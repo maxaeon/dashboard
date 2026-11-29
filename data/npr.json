@@ -1,49 +1,49 @@
 {
-  "updated": "2026-11-28T18:13:20.257061+00:00",
+  "updated": "2026-11-29T18:40:40.829718+00:00",
   "feeds": [
     {
       "id": "1001",
       "name": "Top stories",
       "items": [
         {
-          "title": "EPA says initial tests show no toxic lead contamination in Iowa following detonation",
-          "link": "https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing",
-          "description": "U.S. Army officials called the controlled detonation of roughly five tons of explosive lead azide on Wednesday a success. But some have criticized the Army for a lack of transparen"
+          "title": "Storms expected to affect travel for some as millions head home after Thanksgiving",
+          "link": "https://www.npr.org/2026/11/29/nx-s1-6057169/storms-expected-to-affect-travel-for-some-as-millions-head-home-from-thanksgiving-holiday",
+          "description": "Stormy weather is forecast for one of the busiest periods of the year for travel, with the TSA saying it will screen three million people at U.S. airports on Sunday alone."
         },
         {
-          "title": "COP31 climate talks fail to reach an agreement on fossil fuel language",
-          "link": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
-          "description": "U.N. climate talks collapsed over whether to mention fossil fuels that cause global warning. Several countries and the E.U. would not accept a final proposal without this."
+          "title": "College Board says hackers likely used AI to access student accounts",
+          "link": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts",
+          "description": "The SAT administrator said hackers likely used AI tools to get into systems students use to open accounts and apply for financial aid, accessing names and emails of some users."
         },
         {
-          "title": "Perspective: A hero's name lives on",
-          "link": "https://www.npr.org/2026/11/28/nx-s1-6045586/perspective-a-heros-name-lives-on",
-          "description": "During Pearl Harbor, sailor Doris Miller carried the wounded to safety and fired a machine gun at Japanese planes. Next week, construction of a new aircraft carrier, the USS Doris "
+          "title": "Thriftmas: Holiday shoppers are choosing second-hand stores to save money this year",
+          "link": "https://www.npr.org/2026/11/29/nx-s1-6054130/thriftmas-holiday-shoppers-are-choosing-second-hand-stores-to-save-money-this-year",
+          "description": "Many shoppers are bucking high prices this holiday season by shopping at thrift stores. NPR's Emily Feng visits Fia Thomas's thrift store in Washington, D.C. with Post reporter Mag"
         },
         {
-          "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
-          "link": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
-          "description": "Local officials said the blast appeared to have originated in a neighboring depot for mining explosives."
+          "title": "Gov. Gavin Newsom took on homelessness. As he exits, California's crisis remains",
+          "link": "https://www.npr.org/2026/11/29/nx-s1-6053126/gov-gavin-newsom-homelessness-californias-crisis",
+          "description": "The Democratic governor of California \u2014 and likely White House hopeful \u2014 tried to tackle homelessness. His ambitious agenda moved thousands of people indoors, yet the crisis has go"
         },
         {
-          "title": "New wave of Democratic attorneys general may reshape the justice system",
-          "link": "https://www.npr.org/2026/11/28/g-s1-155837/democratic-attorneys-general-justice-system-texas",
-          "description": "The Democratic victories could have major effects for what alleged crimes are investigated, lawsuits filed and court cases heard across the U.S."
+          "title": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
+          "link": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
+          "description": "A joint statement by their parties Sunday said they had discussed \"the formation of a national unity government,\" with \"both sides seeking to bridge the substantial differences bet"
         },
         {
-          "title": "Sudan's lost generation: War is stealing the childhood of millions",
-          "link": "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood",
-          "description": "Three years of war have stolen childhood from millions of children in Sudan, leaving them displaced, hungry and fighting for survival instead of learning in a classroom."
+          "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+          "link": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+          "description": "Pakistan's military announced Sunday that it will send troops to help strengthen Saudi Arabia's defenses amid relentless attacks by Yemen's Iran-backed Houthi rebels."
         },
         {
-          "title": "Thanksgiving storm batters East Coast. And, Black Friday sales to hit record levels",
-          "link": "https://www.npr.org/2026/11/27/g-s1-156004/up-first-newsletter-thanksgiving-storm-black-friday-shopping-asylum-supreme-court",
-          "description": "A powerful storm knocked out power for nearly 1 million customers and flooded streets. And, experts predict inflation will not dampen American spending for the holidays"
+          "title": "5 ways states could expand voting access after Democrats' election gains",
+          "link": "https://www.npr.org/2026/11/29/nx-s1-6047662/state-voting-changes-democrats",
+          "description": "Democratic wins in states like Arizona, Pennsylvania and Wisconsin could usher in efforts to expand voting rights and ballot access across the country."
         },
         {
-          "title": "French cinema star G\u00e9rard Depardieu ordered to stand trial for rape and sexual assault",
-          "link": "https://www.npr.org/2026/11/27/nx-s1-6055559/gerard-depardieu-trial-rape-france",
-          "description": "The case has become one of the most prominent in France's reckoning with sexual violence, as the #MeToo movement has faced resistance in the country, particularly in the arts."
+          "title": "Spaniards vote in contentious election that could see far-right gains",
+          "link": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
+          "description": "Embattled left-wing Prime Minister Pedro S\u00e1nchez is fighting for his political survival."
         }
       ]
     },
@@ -98,6 +98,16 @@
       "name": "Health",
       "items": [
         {
+          "title": "Here's how to safely store and eat your holiday leftovers",
+          "link": "https://www.npr.org/2026/11/29/nx-s1-6054082/heres-how-to-safely-store-and-eat-your-holiday-leftovers",
+          "description": "NPR's Emily Feng talks to Donald Schaffner, chair of the Department of Food Science at Rutgers University, about the safest way to store and cook your holiday leftovers."
+        },
+        {
+          "title": "Gov. Gavin Newsom took on homelessness. As he exits, California's crisis remains",
+          "link": "https://www.npr.org/2026/11/29/nx-s1-6053126/gov-gavin-newsom-homelessness-californias-crisis",
+          "description": "The Democratic governor of California \u2014 and likely White House hopeful \u2014 tried to tackle homelessness. His ambitious agenda moved thousands of people indoors, yet the crisis has go"
+        },
+        {
           "title": "12 strategies to cut your risk of dementia. Take this quiz to start",
           "link": "https://www.npr.org/2026/11/27/nx-s1-6050867/prevent-dementia-alzheimers-your-turn",
           "description": "Here's something you can do as you gather with family and friends this holiday season: Take a free, five-minute quiz to assess your brain health. You'll learn simple changes to kee"
@@ -126,16 +136,6 @@
           "title": "Doctors struggle to save babies after parents refuse vitamin K",
           "link": "https://www.npr.org/2026/11/24/nx-s1-6001723/vitamin-k-deficiency-refusal-vaccine-misinformation-newborn-bleeding",
           "description": "Doctors are fighting an uphill battle against disinformation about routine vitamin K shots given to newborns in the hospital. It helps prevent a rare but devastating bleeding disor"
-        },
-        {
-          "title": "The human cost of the electric vehicle boom is at the center of a lawsuit in Congo",
-          "link": "https://www.npr.org/2026/11/24/nx-s1-6042912/drc-congo-mining-china-copper-colbalt-critical-minerals",
-          "description": "A landmark lawsuit in Congo sees 27 residents accuse a Chinese-owned copper and cobalt mine of poisoning their community and the government of failing to protect them."
-        },
-        {
-          "title": "'Medicare for all' is back on the drawing board. Does it stand a better chance this time?",
-          "link": "https://www.npr.org/2026/11/23/nx-s1-6047706/health-medicare-for-all-chances",
-          "description": "Several newly elected Democratic U.S. senators campaigned on Medicare for All. Could this be the time it actually gets traction?"
         }
       ]
     }
