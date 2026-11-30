@@ -1,49 +1,49 @@
 {
-  "updated": "2026-11-29T18:40:40.829718+00:00",
+  "updated": "2026-11-30T23:22:32.065939+00:00",
   "feeds": [
     {
       "id": "1001",
       "name": "Top stories",
       "items": [
         {
-          "title": "Storms expected to affect travel for some as millions head home after Thanksgiving",
-          "link": "https://www.npr.org/2026/11/29/nx-s1-6057169/storms-expected-to-affect-travel-for-some-as-millions-head-home-from-thanksgiving-holiday",
-          "description": "Stormy weather is forecast for one of the busiest periods of the year for travel, with the TSA saying it will screen three million people at U.S. airports on Sunday alone."
+          "title": "School buses, hazmats wouldn't have to stop at many rail crossings under DOT plan",
+          "link": "https://www.npr.org/2026/11/30/nx-s1-6051020-e1/school-buses-hazmats-wouldnt-have-to-stop-at-many-rail-crossings-under-dot-plan",
+          "description": "The U.S. Department of Transportation is considering removing a requirement that school buses and trucks hauling hazardous materials stop at more than 70,000 railroad crossings nat"
         },
         {
-          "title": "College Board says hackers likely used AI to access student accounts",
-          "link": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts",
-          "description": "The SAT administrator said hackers likely used AI tools to get into systems students use to open accounts and apply for financial aid, accessing names and emails of some users."
+          "title": "Former Syrian general wanted for crimes against humanity arrested in Lebanon",
+          "link": "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice",
+          "description": "Bassam al-Hassan, a former Syrian general wanted for crimes against humanity and involved in the kidnapping of missing American journalist Austin Tice, has been arrested in Lebanon"
         },
         {
-          "title": "Thriftmas: Holiday shoppers are choosing second-hand stores to save money this year",
-          "link": "https://www.npr.org/2026/11/29/nx-s1-6054130/thriftmas-holiday-shoppers-are-choosing-second-hand-stores-to-save-money-this-year",
-          "description": "Many shoppers are bucking high prices this holiday season by shopping at thrift stores. NPR's Emily Feng visits Fia Thomas's thrift store in Washington, D.C. with Post reporter Mag"
+          "title": "These identical twins are making history, with one replacing the other in Congress",
+          "link": "https://www.npr.org/2026/11/30/nx-s1-6043189/trever-nehls-troy-nehls-congress-twins",
+          "description": "In January, Texas GOP Rep.-elect Trever Nehls will be sworn into the seat now held by his identical twin brother, Republican Rep. Troy Nehls."
         },
         {
-          "title": "Gov. Gavin Newsom took on homelessness. As he exits, California's crisis remains",
-          "link": "https://www.npr.org/2026/11/29/nx-s1-6053126/gov-gavin-newsom-homelessness-californias-crisis",
-          "description": "The Democratic governor of California \u2014 and likely White House hopeful \u2014 tried to tackle homelessness. His ambitious agenda moved thousands of people indoors, yet the crisis has go"
+          "title": "Anthropic has found a theoretical way to crack advanced encryption",
+          "link": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
+          "description": "Experts say the attack poses no immediate risk to the public, and may never be truly useable."
         },
         {
-          "title": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
-          "link": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
-          "description": "A joint statement by their parties Sunday said they had discussed \"the formation of a national unity government,\" with \"both sides seeking to bridge the substantial differences bet"
+          "title": "What does a Senate majority leader actually do anyway?",
+          "link": "https://www.npr.org/2026/11/30/nx-s1-6045928/senate-majority-leader-chuck-schumer-chris-van-hollen",
+          "description": "As Senate Democrats continue to debate who's best to lead them when they take control of the chamber in January, here's a look at what that job actually entails."
         },
         {
-          "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
-          "link": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
-          "description": "Pakistan's military announced Sunday that it will send troops to help strengthen Saudi Arabia's defenses amid relentless attacks by Yemen's Iran-backed Houthi rebels."
+          "title": "Prabowo alleges Indonesia's former police chief wanted to kill him in a treason plot",
+          "link": "https://www.npr.org/2026/11/30/g-s1-156174/prabowo-alleges-indonesias-former-police-chief-wanted-to-kill-him-in-a-treason-plot",
+          "description": "In a televised speech, Prabowo claims police Gen. Listyo Sigit Prabowo and others sought to protect corrupt interests and prevent his administration from taking office."
         },
         {
-          "title": "5 ways states could expand voting access after Democrats' election gains",
-          "link": "https://www.npr.org/2026/11/29/nx-s1-6047662/state-voting-changes-democrats",
-          "description": "Democratic wins in states like Arizona, Pennsylvania and Wisconsin could usher in efforts to expand voting rights and ballot access across the country."
+          "title": "The Supreme Court case that could change America's gun laws",
+          "link": "https://www.npr.org/2026/11/30/g-s1-155272/supreme-court-gun-laws",
+          "description": "The Supreme Court this week is hearing arguments testing what \u2014 if any \u2014 power states have to make their own judgments about semi-automatic weapons."
         },
         {
-          "title": "Spaniards vote in contentious election that could see far-right gains",
-          "link": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
-          "description": "Embattled left-wing Prime Minister Pedro S\u00e1nchez is fighting for his political survival."
+          "title": "Unpacking BAAJA, the permitting reform bill that both sides say will reshape the U.S.",
+          "link": "https://www.npr.org/2026/11/30/nx-s1-6054091/baaja-permitting-reform-bill-controversy",
+          "description": "The Senate passed BAAJA, a sweeping permitting reform bill, with little debate. Environmental, historic preservation, public health and tribal groups are urging the House to either"
         }
       ]
     },
@@ -51,6 +51,11 @@
       "id": "1007",
       "name": "Science",
       "items": [
+        {
+          "title": "Anthropic has found a theoretical way to crack advanced encryption",
+          "link": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
+          "description": "Experts say the attack poses no immediate risk to the public, and may never be truly useable."
+        },
         {
           "title": "California voters pass billionaire's measure to bankroll his own medical lab",
           "link": "https://www.npr.org/2026/11/27/nx-s1-6052399/california-voters-pass-billionaires-measure-to-bankroll-his-own-medical-lab",
@@ -85,11 +90,6 @@
           "title": "More people are getting the flu. Should you get a flu shot before you travel?",
           "link": "https://www.npr.org/2026/11/17/nx-s1-6043086/thanksgiving-travel-cold-flu-vaccine-shot-booster",
           "description": "Thanksgiving is just around the corner, just as millions of Americans are expected to travel for the holidays. Another thing that's upon us? Cold and flu season."
-        },
-        {
-          "title": "Brain cell mapping lays groundwork for better treatments for conditions like dementia",
-          "link": "https://www.npr.org/2026/11/16/nx-s1-6038924/brain-cell-mapping-lays-groundwork-for-better-treatments-for-conditions-like-dementia",
-          "description": "A major effort from brain researchers around the world has yielded a cellular atlas of the basal ganglia \u2014 structures key to learning and controlling motor skills."
         }
       ]
     },
@@ -97,6 +97,16 @@
       "id": "1128",
       "name": "Health",
       "items": [
+        {
+          "title": "Democrats won big in Texas. Could they loosen the state's strict bans on abortion?",
+          "link": "https://www.npr.org/2026/11/30/nx-s1-6039272/democrats-texas-midterm-abortion-ban-gina-hinojosa-nathan-johnson",
+          "description": "Democrats in Texas won races for Governor, Attorney General and U.S. Senator. Without control of the state senate, making abortion legal entirely again is unlikely, but they can ch"
+        },
+        {
+          "title": "A simple sleep hack could improve your health",
+          "link": "https://www.npr.org/2026/11/30/nx-s1-6048723/sleep-bedtime-health",
+          "description": "A growing body of evidence makes a strong case that maintaining a regular sleep schedule is a powerful factor in better health."
+        },
         {
           "title": "Here's how to safely store and eat your holiday leftovers",
           "link": "https://www.npr.org/2026/11/29/nx-s1-6054082/heres-how-to-safely-store-and-eat-your-holiday-leftovers",
@@ -126,16 +136,6 @@
           "title": "This group of seamstresses mends shirts to make chemo easier for cancer patients",
           "link": "https://www.npr.org/2026/11/24/nx-s1-6044239-e1/this-group-of-seamstresses-mends-shirts-to-make-chemo-easier-for-cancer-patients",
           "description": "Seamstresses in Ohio and other states are making zippered shirts for cancer patients so they can more comfortably undergo chemotherapy treatments."
-        },
-        {
-          "title": "Here's the public health guidance for possible lead exposure in Iowa",
-          "link": "https://www.npr.org/2026/11/24/nx-s1-6052351/heres-the-public-health-guidance-for-possible-lead-exposure-in-iowa",
-          "description": "NPR's Juana Summers talks with Dr. Dan McCabe, medical director of the Iowa Poison Control Center, about how people can protect themselves after the Army detonates degraded lead az"
-        },
-        {
-          "title": "Doctors struggle to save babies after parents refuse vitamin K",
-          "link": "https://www.npr.org/2026/11/24/nx-s1-6001723/vitamin-k-deficiency-refusal-vaccine-misinformation-newborn-bleeding",
-          "description": "Doctors are fighting an uphill battle against disinformation about routine vitamin K shots given to newborns in the hospital. It helps prevent a rare but devastating bleeding disor"
         }
       ]
     }
