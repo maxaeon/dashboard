@@ -1,49 +1,49 @@
 {
-  "updated": "2026-12-03T12:34:14.051219+00:00",
+  "updated": "2026-12-04T19:01:16.735076+00:00",
   "feeds": [
     {
       "id": "1001",
       "name": "Top stories",
       "items": [
         {
-          "title": "SCOTUS skeptical in gun case. And, Nolan Wells' parents discuss fight for answers",
-          "link": "https://www.npr.org/2026/12/03/g-s1-156758/up-first-newsletter-ar-15-scotus-faa-duffy-jensen-huang-nolan-wells",
-          "description": "The conservative Supreme Court majority appears inclined to bar state and local governments from adopting bans on semi-automatic weapons. And, Nolan Wells' parents sit down for an "
+          "title": "Planes drop leaflets over Havana calling for free Cuban elections",
+          "link": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
+          "description": "Two small planes dropped leaflets over Havana, demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel D\u00edaz-Canel as an anti-govern"
         },
         {
-          "title": "Ready to find a new life purpose? Here's a tool to map your next chapter",
-          "link": "https://www.npr.org/2026/12/03/nx-s1-5996690/life-purpose-find-goals-midlife",
-          "description": "If you're looking for a new direction in midlife, try this no-pressure approach to finding your passion."
+          "title": "FBI interviews former USAID officials about documents newly posted on agency website",
+          "link": "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization",
+          "description": "The United States Agency for International Development website had been frozen since Trump dismantled the agency. New documents were just posted \u2014 and the FBI interviewed some of t"
         },
         {
-          "title": "Nvidia's Huang to tell Senate he 'did not see clearly' China's geopolitical risks",
-          "link": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
-          "description": "The CEO will face questions over how his company's advanced AI chips are reaching China, as well as his relationship with Alice Huang, whom U.S. officials say had contact with Chin"
+          "title": "Moscow demands the release of a Russian TV journalist in ICE custody",
+          "link": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko",
+          "description": "\"If Washington does not immediately release our journalist ... the Russian side will be compelled to act in accordance with the principle of reciprocity,\" said a Foreign Ministry s"
         },
         {
-          "title": "Immigration advocates are turning to an obscure law to try to sue the Trump administration",
-          "link": "https://www.npr.org/2026/12/03/g-s1-156680/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-administration",
-          "description": "People who say they were harmed by President Trump's immigration crackdown are increasingly turning to an obscure law from the 1940s in hopes of eventually suing the federal govern"
+          "title": "Remembering Oscar-winning actor Michael Caine",
+          "link": "https://www.npr.org/2026/12/04/nx-s1-6063485/remembering-oscar-winning-actor-michael-caine",
+          "description": "Caine, who died on Dec. 1, appeared in more than 100 films over the course of his career, including Alfie, The Ipcress File and The Dark Knight Batman films. Originally broadcast i"
         },
         {
-          "title": "'Crazy' November record heat hit levels not expected until the 2030s",
-          "link": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat",
-          "description": "Earth's average temperature for November soared to a level of warmth many climate models didn't expect for seven or eight more years. Scientists called the readings \"horrifying,\" \""
+          "title": "East Potomac's future is unclear. Golfers keep showing up, with tees and trash bags",
+          "link": "https://www.npr.org/2026/12/04/nx-s1-6062477/east-potomac-golfers-lawsuit-planning-commission",
+          "description": "East Potomac Park in D.C. is open under a judge's order, but without a golf course operator. Residents have stepped in to collect trash alongside other efforts to save the beloved "
         },
         {
-          "title": "Cubans brave the sea to scavenge goods from a sunken cargo ship",
-          "link": "https://www.npr.org/2026/12/03/nx-s1-6063350/cuba-sunken-cargo-ship",
-          "description": "The sinking of the Halima container ship near a Cuban port last week has been a windfall for residents suffering from the country's severe economic crisis."
+          "title": "How confidence hurts you (in sports betting)",
+          "link": "https://www.npr.org/sections/planet-money/2026/12/04/nx-s1-6064047/how-confidence-hurts-you-in-sports-betting",
+          "description": "Sports gamblers already think they're making more money on average than they are. But a study shows this type of bet is particularly costly."
         },
         {
-          "title": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food",
-          "link": "https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food",
-          "description": "The Trump administration proposal calls for cutting sugar levels and boosting protein in student meals."
+          "title": "Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right at the middle of this'",
+          "link": "https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick",
+          "description": "Sen. Chris Van Hollen says Commerce Secretary Howard Lutnick knew about warnings of Nvidia chip smuggling to China and \"did nothing about it.\""
         },
         {
-          "title": "In Supreme Court gun case arguments, no slam dunk for either side",
-          "link": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois",
-          "description": "The Supreme Court heard arguments Tuesday in a case about whether states can ban AR-15-style weapons."
+          "title": "Senators call for subpoenas of Nvidia's board. And, Gulf war could expand after recent strikes",
+          "link": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
+          "description": "Unsatisfied with Nvidia CEO Jensen Huang's testimony, senators have decided to ramp up investigations into what the company knew. And, the Iran war could expand after Syrian office"
         }
       ]
     },
@@ -98,6 +98,21 @@
       "name": "Health",
       "items": [
         {
+          "title": "FBI interviews former USAID officials about documents newly posted on agency website",
+          "link": "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization",
+          "description": "The United States Agency for International Development website had been frozen since Trump dismantled the agency. New documents were just posted \u2014 and the FBI interviewed some of t"
+        },
+        {
+          "title": "Frozen bits of bats could harbor hints about the next spillover virus",
+          "link": "https://www.npr.org/2026/12/04/nx-s1-6062460/coronavirus-covid-bats-frozen",
+          "description": "How do you find the next virus that might spillover from animals to humans? Fieldwork is essential. But what about digging into museum collections of frozen animal parts?"
+        },
+        {
+          "title": "There's a better way to FaceTime with your grandkids",
+          "link": "https://www.npr.org/2026/12/03/g-s1-156611/theres-a-better-way-to-facetime-with-your-grandkids",
+          "description": "Video chatting with little kids can be chaotic for everyone involved. Here's how to make it a more pleasant and meaningful experience."
+        },
+        {
           "title": "Ready to find a new life purpose? Here's a tool to map your next chapter",
           "link": "https://www.npr.org/2026/12/03/nx-s1-5996690/life-purpose-find-goals-midlife",
           "description": "If you're looking for a new direction in midlife, try this no-pressure approach to finding your passion."
@@ -121,21 +136,6 @@
           "title": "Here's how to safely store and eat your holiday leftovers",
           "link": "https://www.npr.org/2026/11/29/nx-s1-6054082/heres-how-to-safely-store-and-eat-your-holiday-leftovers",
           "description": "NPR's Emily Feng talks to Donald Schaffner, chair of the Department of Food Science at Rutgers University, about the safest way to store and cook your holiday leftovers."
-        },
-        {
-          "title": "Gov. Gavin Newsom took on homelessness. As he exits, California's crisis remains",
-          "link": "https://www.npr.org/2026/11/29/nx-s1-6053126/gov-gavin-newsom-homelessness-californias-crisis",
-          "description": "The Democratic governor of California \u2014 and likely White House hopeful \u2014 tried to tackle homelessness. His ambitious agenda moved thousands of people indoors, yet the crisis has go"
-        },
-        {
-          "title": "12 strategies to cut your risk of dementia. Take this quiz to start",
-          "link": "https://www.npr.org/2026/11/27/nx-s1-6050867/prevent-dementia-alzheimers-your-turn",
-          "description": "Here's something you can do as you gather with family and friends this holiday season: Take a free, five-minute quiz to assess your brain health. You'll learn simple changes to kee"
-        },
-        {
-          "title": "Public health specialist discusses the aftermath of the munitions detonation in Iowa",
-          "link": "https://www.npr.org/2026/11/26/nx-s1-6053950/public-health-specialist-discusses-the-aftermath-of-the-munitions-detonation-in-iowa",
-          "description": "NPR's A Martinez speaks with public health specialist Will Sander of the University of Illinois Urbana-Champaign about the aftermath of the Iowa munitions detonation."
         }
       ]
     }
