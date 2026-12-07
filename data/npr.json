@@ -1,49 +1,49 @@
 {
-  "updated": "2026-12-06T18:42:45.758349+00:00",
+  "updated": "2026-12-07T23:48:02.478479+00:00",
   "feeds": [
     {
       "id": "1001",
       "name": "Top stories",
       "items": [
         {
-          "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
-          "link": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
-          "description": "A skyscraper in Saudi Arabia's capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack by the rebels in the most recent front in"
+          "title": "Federal court blocks Trump administration's posting of unredacted 'USAID files'",
+          "link": "https://www.npr.org/2026/12/07/g-s1-157890/trump-administration-usaid",
+          "description": "That's how the Trump administration refers to unredacted emails and other USAID communications posted, including the names of agency employees and partners. The court ruling came o"
         },
         {
-          "title": "Israeli strike kills Hamas military chief in Gaza",
-          "link": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
-          "description": "The strike comes as the Trump administration's Board of Peace attempts to advance a plan for Hamas to disarm and Israeli forces to withdraw from the territory."
+          "title": "First images from NASA's Roman Space Telescope capture the universe like never before",
+          "link": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos",
+          "description": "NASA has released the first images from its Nancy Grace Roman Space Telescope during the American Geophysical Union annual meeting on Monday."
         },
         {
-          "title": "California could be the first state to require standards for powerful AI models",
-          "link": "https://www.npr.org/2026/12/06/nx-s1-5094150/california-could-be-the-first-state-to-require-standards-for-powerful-ai-models",
-          "description": "California lawmakers passed a bill that seeks to prevent AI-induced \"catastrophes.\" Companies that build large AI models would be required to test their products to make sure they "
+          "title": "How 23/5 stock trading could change the markets",
+          "link": "https://www.npr.org/2026/12/07/nx-s1-6068031/how-23-5-stock-trading-could-change-the-markets",
+          "description": "NPR's Sacha Pfeiffer speaks with Bidisha Chakrabarty, chair of the department of finance at Iowa State University, about the new extended trading hours in U.S. stock exchanges."
         },
         {
-          "title": "\u200bDemocratic leader Chuck Schumer to retire at the end of 2028",
-          "link": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028",
-          "description": "Schumer said in a Sunday speech that it was time to \"pass the baton\" to the next generation."
+          "title": "Tesla and SpaceX call off a merger \u2014 at least for now",
+          "link": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off",
+          "description": "A merger between the two companies would have consolidated Elon Musk's power over both."
         },
         {
-          "title": "Could a new treatment for West Nile and dengue come from\u2026 iguanas?",
-          "link": "https://www.npr.org/2026/12/06/nx-s1-6066552/new-treatment-virus-west-nile-dengue-iguanas",
-          "description": "An immune protein found in Iguanas has strong anti-dengue/yellow fever/west nile virus capabilities. It's a long way from being used in humans, but there's value in looking for ant"
+          "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
+          "link": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
+          "description": "With the far-right Alternative for Germany's Ulrich Siegmund poised to become the first AfD state leader this week, immigrants, churches and others are mobilizing in opposition."
         },
         {
-          "title": "Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance",
-          "link": "https://www.npr.org/2026/12/06/nx-s1-6060272/isis-fighter-rebuilds",
-          "description": "Thirty-year old Abdelhamid Al-Madioum is back home in Minneapolis after fighting for ISIS. Gravely injured, he is now helping the U.S. and trying to start a new life."
+          "title": "Malaysia deports 1,450 Myanmar nationals, including children, despite safety fears",
+          "link": "https://www.npr.org/2026/12/07/g-s1-157819/malaysia-deports-1-450-myanmar-nationals-including-children-despite-safety-fears",
+          "description": "Malaysia's home ministry said the move aims to address overcrowding in detention centers and reduce costs. The United Nations and rights groups have criticized the decision, citing"
         },
         {
-          "title": "It's called '23/5' -- and it marks a big change for stocks in the US",
-          "link": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it",
-          "description": "It's called 23/5 \u2014 and it means people can trade stocks from Sunday evening to Friday evening for 23 hours a day. It could have big implications but many in Wall Street are not thr"
+          "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
+          "link": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
+          "description": "Gadi Eisenkot says he has secured enough support to form a governing coalition and oust Benjamin Netanyahu. And, after securing the Senate Majority Leader position, Schumer says he"
         },
         {
-          "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
-          "link": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
-          "description": "Chinese state media reports a truck caught fire in a tunnel in southeastern China, trapping other vehicles and killing 26 passengers on a long distance bus"
+          "title": "He loved his public radio job. Then Alabama passed the 'Gulf of America' law",
+          "link": "https://www.npr.org/2026/12/07/nx-s1-6027719/gulf-of-america-trump-alabama-public-radio-wbhm",
+          "description": "Will Dahlberg led Alabama public radio station WBHM until the state followed President Trump's lead and renamed the body of water on its southern shore."
         }
       ]
     },
@@ -51,6 +51,16 @@
       "id": "1007",
       "name": "Science",
       "items": [
+        {
+          "title": "First images from NASA's Roman Space Telescope capture the universe like never before",
+          "link": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos",
+          "description": "NASA has released the first images from its Nancy Grace Roman Space Telescope during the American Geophysical Union annual meeting on Monday."
+        },
+        {
+          "title": "This 'structural marvel' is likely sitting in your fridge right now",
+          "link": "https://www.npr.org/2026/12/07/nx-s1-6060824/this-structural-marvel-is-likely-sitting-in-your-fridge-right-now",
+          "description": "A new study explores a feat of evolution and engineering that most of us have in our fridge: the bird egg."
+        },
         {
           "title": "Could a new treatment for West Nile and dengue come from\u2026 iguanas?",
           "link": "https://www.npr.org/2026/12/06/nx-s1-6066552/new-treatment-virus-west-nile-dengue-iguanas",
@@ -80,16 +90,6 @@
           "title": "Invading armies, subterfuge and conquest: How fire ant wars affect ecosystems",
           "link": "https://www.npr.org/2026/11/23/nx-s1-6037814/invading-armies-subterfuge-and-conquest-how-fire-ant-wars-affect-ecosystems",
           "description": "Ants disperse seeds, scavenge, turn soil and serve as a food source in their ecosystems. If local ants are displaced by invasive ants from elsewhere, the effects are widely felt."
-        },
-        {
-          "title": "'Medicare for all' is back on the drawing board. Does it stand a better chance this time?",
-          "link": "https://www.npr.org/2026/11/23/nx-s1-6047706/health-medicare-for-all-chances",
-          "description": "Several newly elected Democratic U.S. senators campaigned on Medicare for All. Could this be the time it actually gets traction?"
-        },
-        {
-          "title": "Scientists sequenced a whale's entire genome using drones and whale snot",
-          "link": "https://www.npr.org/2026/11/21/nx-s1-6044816/scientists-sequenced-a-whales-entire-genome-using-drones-and-whale-snot",
-          "description": "Scientists were able to sequence the entire genome of a whale using samples of its snot. They used sharp flying skills and commercial drones affixed with petri dishes to collect th"
         }
       ]
     },
@@ -97,6 +97,21 @@
       "id": "1128",
       "name": "Health",
       "items": [
+        {
+          "title": "Federal court blocks Trump administration's posting of unredacted 'USAID files'",
+          "link": "https://www.npr.org/2026/12/07/g-s1-157890/trump-administration-usaid",
+          "description": "That's how the Trump administration refers to unredacted emails and other USAID communications posted, including the names of agency employees and partners. The court ruling came o"
+        },
+        {
+          "title": "Holidays have you feeling bloated? Read this before reaching for supplements",
+          "link": "https://www.npr.org/2026/12/07/nx-s1-6048781/bloating-supplement-stomach-gas-research",
+          "description": "Gastroenterologists say social media has brought the common issue of bloating into the spotlight. Many ads and influencers praise supplements that promise better gut health and dig"
+        },
+        {
+          "title": "Infectious disease specialist discusses the risk for measles in adults",
+          "link": "https://www.npr.org/2026/12/07/nx-s1-6065390/infectious-disease-specialist-discusses-the-risk-of-measles-in-adults",
+          "description": "NPR's Michel Martin speaks with infectious disease specialist and epidemiologist Dr. Celine Gounder about adults that may be at a higher risk for measles."
+        },
         {
           "title": "People ask AI chatbots for diet advice. It could be making their eating disorders worse",
           "link": "https://www.npr.org/2026/12/06/nx-s1-5985251/people-ask-ai-chatbots-for-diet-advice-it-could-be-making-their-eating-disorders-worse",
@@ -121,21 +136,6 @@
           "title": "'This is an emergency.' Cities brace for Medicaid cuts with disaster plans",
           "link": "https://www.npr.org/2026/12/05/nx-s1-6062429/medicaid-work-boston-portland-disaster-incident-command",
           "description": "\"Incident command\" protocols were first developed to deal with wildfires in the 1970s. Now, several cities are using them to help navigate the rollout of steep Medicaid cuts. Healt"
-        },
-        {
-          "title": "FBI interviews former USAID officials about documents newly posted on agency website",
-          "link": "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization",
-          "description": "The United States Agency for International Development website had been frozen since Trump dismantled the agency. New documents were just posted \u2014 and the FBI interviewed some of t"
-        },
-        {
-          "title": "Frozen bits of bats could harbor hints about the next spillover virus",
-          "link": "https://www.npr.org/2026/12/04/nx-s1-6062460/coronavirus-covid-bats-frozen",
-          "description": "How do you find the next virus that might spillover from animals to humans? Fieldwork is essential. But what about digging into museum collections of frozen animal parts?"
-        },
-        {
-          "title": "There's a better way to FaceTime with your grandkids",
-          "link": "https://www.npr.org/2026/12/03/g-s1-156611/theres-a-better-way-to-facetime-with-your-grandkids",
-          "description": "Video chatting with little kids can be chaotic for everyone involved. Here's how to make it a more pleasant and meaningful experience."
         }
       ]
     }
