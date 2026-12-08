@@ -1,49 +1,49 @@
 {
-  "updated": "2026-12-07T23:48:02.478479+00:00",
+  "updated": "2026-12-08T21:55:42.895323+00:00",
   "feeds": [
     {
       "id": "1001",
       "name": "Top stories",
       "items": [
         {
-          "title": "Federal court blocks Trump administration's posting of unredacted 'USAID files'",
-          "link": "https://www.npr.org/2026/12/07/g-s1-157890/trump-administration-usaid",
-          "description": "That's how the Trump administration refers to unredacted emails and other USAID communications posted, including the names of agency employees and partners. The court ruling came o"
+          "title": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
+          "link": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers",
+          "description": "\"NAZA\" is an acronym for the Hebrew term for collateral damage. Israeli filmmakers Yuval Abraham and Rachel Szor say the concept has helped \"normalize\" the killing of civilians in "
         },
         {
-          "title": "First images from NASA's Roman Space Telescope capture the universe like never before",
-          "link": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos",
-          "description": "NASA has released the first images from its Nancy Grace Roman Space Telescope during the American Geophysical Union annual meeting on Monday."
+          "title": "Trump cut funding for an Arctic climate report. Scientists produced it anyway",
+          "link": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic",
+          "description": "This year's Arctic Report Card finds climate change continues to warm the region faster than the rest of the planet. The scientific community rallied to finish the report after it "
         },
         {
-          "title": "How 23/5 stock trading could change the markets",
-          "link": "https://www.npr.org/2026/12/07/nx-s1-6068031/how-23-5-stock-trading-could-change-the-markets",
-          "description": "NPR's Sacha Pfeiffer speaks with Bidisha Chakrabarty, chair of the department of finance at Iowa State University, about the new extended trading hours in U.S. stock exchanges."
+          "title": "Trump's EEOC overturns 1966 rule requiring companies to report workers' race and sex",
+          "link": "https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment",
+          "description": "For six decades, the Equal Employment Opportunity Commission used employers' demographic data to look for signs of job discrimination. Now the commission has voted 2-1 to end the d"
         },
         {
-          "title": "Tesla and SpaceX call off a merger \u2014 at least for now",
-          "link": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off",
-          "description": "A merger between the two companies would have consolidated Elon Musk's power over both."
+          "title": "A 27-year-old died of Ebola. In the chaotic aftermath, nothing seemed to go right",
+          "link": "https://www.npr.org/2026/12/08/g-s1-156810/ebola-death-burial-democratic-republic-of-congo",
+          "description": "The burial team arrives. But there is no coffin. The response to an Ebola death in the Democratic Republic of Congo tests people's patience."
         },
         {
-          "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
-          "link": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
-          "description": "With the far-right Alternative for Germany's Ulrich Siegmund poised to become the first AfD state leader this week, immigrants, churches and others are mobilizing in opposition."
+          "title": "Chinese chef's U.S. death sparks outrage in China as Asian stars pay tribute",
+          "link": "https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute",
+          "description": "Many expressed concerns about racial discrimination and security in the U.S. Yeoh shared her condolences on Instagram, calling Liang a devoted father."
         },
         {
-          "title": "Malaysia deports 1,450 Myanmar nationals, including children, despite safety fears",
-          "link": "https://www.npr.org/2026/12/07/g-s1-157819/malaysia-deports-1-450-myanmar-nationals-including-children-despite-safety-fears",
-          "description": "Malaysia's home ministry said the move aims to address overcrowding in detention centers and reduce costs. The United Nations and rights groups have criticized the decision, citing"
+          "title": "Alexandria Ocasio-Cortez says she will run for U.S. Senate",
+          "link": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate",
+          "description": "The New York Democrat and progressive superstar said she would run to succeed Chuck Schumer when his Senate term ends at the end of 2028."
         },
         {
-          "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
-          "link": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
-          "description": "Gadi Eisenkot says he has secured enough support to form a governing coalition and oust Benjamin Netanyahu. And, after securing the Senate Majority Leader position, Schumer says he"
+          "title": "A far-right party will lead a German state for the first time since the Nazi era",
+          "link": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
+          "description": "A far-right leader will head a German state for the first time since World War II. The Alternative for Germany's Ulrich Siegmund won as governor of Saxony-Anhalt. Germany's chancel"
         },
         {
-          "title": "He loved his public radio job. Then Alabama passed the 'Gulf of America' law",
-          "link": "https://www.npr.org/2026/12/07/nx-s1-6027719/gulf-of-america-trump-alabama-public-radio-wbhm",
-          "description": "Will Dahlberg led Alabama public radio station WBHM until the state followed President Trump's lead and renamed the body of water on its southern shore."
+          "title": "SCOTUS weighs voter registration case. And, Trump to use TikTok settlement for arch",
+          "link": "https://www.npr.org/2026/12/08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors",
+          "description": "The Supreme Court will hear a case focused on two provisions of Arizona's voting law. And, the White House said Trump's arch is expected to be funded with $300 million from a TikTo"
         }
       ]
     },
@@ -51,6 +51,21 @@
       "id": "1007",
       "name": "Science",
       "items": [
+        {
+          "title": "Trump cut funding for an Arctic climate report. Scientists produced it anyway",
+          "link": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic",
+          "description": "This year's Arctic Report Card finds climate change continues to warm the region faster than the rest of the planet. The scientific community rallied to finish the report after it "
+        },
+        {
+          "title": "Inside one company's plans to mass-produce nuclear power",
+          "link": "https://www.npr.org/2026/12/08/nx-s1-5980439/small-modular-reactor-smr-nuclear-power-aalo-trump",
+          "description": "Austin-based Aalo Atomics hopes to begin cranking out nuclear plants in a matter of years."
+        },
+        {
+          "title": "Scientists install sensors in Lake Superior to spot and study 'ghost particles'",
+          "link": "https://www.npr.org/2026/12/08/nx-s1-6052466/scientists-install-sensors-in-lake-superior-to-spot-and-study-ghost-particles",
+          "description": "Scientists are hunting for neutrinos deep in Lake Superior. The tiny packets of energy are sometimes called \"ghost particles\" because they're so difficult to spot and study."
+        },
         {
           "title": "First images from NASA's Roman Space Telescope capture the universe like never before",
           "link": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos",
@@ -75,21 +90,6 @@
           "title": "Anthropic has found a theoretical way to crack advanced encryption",
           "link": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
           "description": "Experts say the attack poses no immediate risk to the public. But it reveals a potential vulnerability that some worry could eventually be exploited."
-        },
-        {
-          "title": "California voters pass billionaire's measure to bankroll his own medical lab",
-          "link": "https://www.npr.org/2026/11/27/nx-s1-6052399/california-voters-pass-billionaires-measure-to-bankroll-his-own-medical-lab",
-          "description": "California voters passed a ballot measure backed by a billionaire to fund $8.4 billion in immunology research. Half the funding will go to the research group funded by the same bil"
-        },
-        {
-          "title": "This week in science: anxiety in college students, potatoes on the moon and whale snot",
-          "link": "https://www.npr.org/2026/11/26/nx-s1-6044622/this-week-in-science-anxiety-in-college-students-potatoes-on-the-moon-and-whale-snot",
-          "description": "Science reporters Nate Rott and Sanden Totten talk about the growing risk of anxiety among college students, a simulation of growing potatoes on the Moon, and the genetic secrets i"
-        },
-        {
-          "title": "Invading armies, subterfuge and conquest: How fire ant wars affect ecosystems",
-          "link": "https://www.npr.org/2026/11/23/nx-s1-6037814/invading-armies-subterfuge-and-conquest-how-fire-ant-wars-affect-ecosystems",
-          "description": "Ants disperse seeds, scavenge, turn soil and serve as a food source in their ecosystems. If local ants are displaced by invasive ants from elsewhere, the effects are widely felt."
         }
       ]
     },
@@ -97,6 +97,16 @@
       "id": "1128",
       "name": "Health",
       "items": [
+        {
+          "title": "A 27-year-old died of Ebola. In the chaotic aftermath, nothing seemed to go right",
+          "link": "https://www.npr.org/2026/12/08/g-s1-156810/ebola-death-burial-democratic-republic-of-congo",
+          "description": "The burial team arrives. But there is no coffin. The response to an Ebola death in the Democratic Republic of Congo tests people's patience."
+        },
+        {
+          "title": "Public health group releases new definition for measles-related death",
+          "link": "https://www.npr.org/2026/12/08/nx-s1-6068167/public-health-group-releases-new-definition-for-measles-related-death",
+          "description": "A group of state epidemiologists voted Monday on a definition of measles-related deaths. It's a significant move in the disagreement states and CDC have had over defining what is a"
+        },
         {
           "title": "Federal court blocks Trump administration's posting of unredacted 'USAID files'",
           "link": "https://www.npr.org/2026/12/07/g-s1-157890/trump-administration-usaid",
@@ -126,16 +136,6 @@
           "title": "Could a new treatment for West Nile and dengue come from\u2026 iguanas?",
           "link": "https://www.npr.org/2026/12/06/nx-s1-6066552/new-treatment-virus-west-nile-dengue-iguanas",
           "description": "An immune protein found in Iguanas has strong anti-dengue/yellow fever/west nile virus capabilities. It's a long way from being used in humans, but there's value in looking for ant"
-        },
-        {
-          "title": "They tried psychedelic treatment for mental illness. They had lingering side effects",
-          "link": "https://www.npr.org/2026/12/05/nx-s1-6065496/psychedelic-side-effects",
-          "description": "Psychedelics could transform mental health care, but some advocates and researchers say there needs to be more focus on people with persistent troubles after using these drugs."
-        },
-        {
-          "title": "'This is an emergency.' Cities brace for Medicaid cuts with disaster plans",
-          "link": "https://www.npr.org/2026/12/05/nx-s1-6062429/medicaid-work-boston-portland-disaster-incident-command",
-          "description": "\"Incident command\" protocols were first developed to deal with wildfires in the 1970s. Now, several cities are using them to help navigate the rollout of steep Medicaid cuts. Healt"
         }
       ]
     }
