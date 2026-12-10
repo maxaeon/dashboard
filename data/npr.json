@@ -1,49 +1,49 @@
 {
-  "updated": "2026-12-08T21:55:42.895323+00:00",
+  "updated": "2026-12-10T00:52:26.719303+00:00",
   "feeds": [
     {
       "id": "1001",
       "name": "Top stories",
       "items": [
         {
-          "title": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
-          "link": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers",
-          "description": "\"NAZA\" is an acronym for the Hebrew term for collateral damage. Israeli filmmakers Yuval Abraham and Rachel Szor say the concept has helped \"normalize\" the killing of civilians in "
+          "title": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker",
+          "link": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary",
+          "description": "In a regulatory filing, the company said Huang also forfeited $189 million in shares and that multiple federal and state investigations are underway as a national security scandal "
         },
         {
-          "title": "Trump cut funding for an Arctic climate report. Scientists produced it anyway",
-          "link": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic",
-          "description": "This year's Arctic Report Card finds climate change continues to warm the region faster than the rest of the planet. The scientific community rallied to finish the report after it "
+          "title": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
+          "link": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation",
+          "description": "The Federal Reserve raised its benchmark interest rate by a quarter percentage point in an effort to bring rising prices under control \u2014 despite President Trump's call for lower ra"
         },
         {
-          "title": "Trump's EEOC overturns 1966 rule requiring companies to report workers' race and sex",
-          "link": "https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment",
-          "description": "For six decades, the Equal Employment Opportunity Commission used employers' demographic data to look for signs of job discrimination. Now the commission has voted 2-1 to end the d"
+          "title": "Republicans are on divergent paths as they try to avoid another government shutdown",
+          "link": "https://www.npr.org/2026/12/09/nx-s1-6070659/government-funding-congress-shutdown",
+          "description": "With a shutdown deadline fast approaching, the House on Wednesday passed a narrowly-tailored stopgap plan to keep the government open, while the Senate struggled to make progress o"
         },
         {
-          "title": "A 27-year-old died of Ebola. In the chaotic aftermath, nothing seemed to go right",
-          "link": "https://www.npr.org/2026/12/08/g-s1-156810/ebola-death-burial-democratic-republic-of-congo",
-          "description": "The burial team arrives. But there is no coffin. The response to an Ebola death in the Democratic Republic of Congo tests people's patience."
+          "title": "Jensen Huang didn't start the leather jacket trend, and he won't end it either",
+          "link": "https://www.npr.org/2026/12/09/nx-s1-6068124/leather-jacket-jensen-huang-nvidia",
+          "description": "Before the Nvidia CEO traded his signature outerwear for blue cotton, he helped turn the black leather jacket into a Silicon Valley staple. Shoppers and menswear experts say its co"
         },
         {
-          "title": "Chinese chef's U.S. death sparks outrage in China as Asian stars pay tribute",
-          "link": "https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute",
-          "description": "Many expressed concerns about racial discrimination and security in the U.S. Yeoh shared her condolences on Instagram, calling Liang a devoted father."
+          "title": "Hacks on water facilities more widespread than previously thought, new research finds",
+          "link": "https://www.npr.org/2026/12/09/nx-s1-6069939/cyberattack-water-facilities-research",
+          "description": "Cybersecurity experts say that hackers who compromised hundreds of water treatment facilities across the U.S. over the summer hit thousands of industrial devices in more than two d"
         },
         {
-          "title": "Alexandria Ocasio-Cortez says she will run for U.S. Senate",
-          "link": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate",
-          "description": "The New York Democrat and progressive superstar said she would run to succeed Chuck Schumer when his Senate term ends at the end of 2028."
+          "title": "SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed",
+          "link": "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez",
+          "description": "The White House says judges shouldn't have a role in where to send migrants. And, the U.S. has indicted a Chinese executive, alleging he helped Megaspeed divert Nvidia tech to Chin"
         },
         {
-          "title": "A far-right party will lead a German state for the first time since the Nazi era",
-          "link": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
-          "description": "A far-right leader will head a German state for the first time since World War II. The Alternative for Germany's Ulrich Siegmund won as governor of Saxony-Anhalt. Germany's chancel"
+          "title": "The best games of 2026, picked by NPR's staff",
+          "link": "https://www.npr.org/2026/12/09/nx-s1-6047514/best-games-2026-npr-gta-zelda",
+          "description": "NPR staff round up their favorite games from a year defined by Grand Theft Auto 6's titanic release."
         },
         {
-          "title": "SCOTUS weighs voter registration case. And, Trump to use TikTok settlement for arch",
-          "link": "https://www.npr.org/2026/12/08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors",
-          "description": "The Supreme Court will hear a case focused on two provisions of Arizona's voting law. And, the White House said Trump's arch is expected to be funded with $300 million from a TikTo"
+          "title": "Syrians celebrate the anniversary of the fall of a dictator",
+          "link": "https://www.npr.org/2026/12/09/nx-s1-6069812/syria-revolution-war-anniversary",
+          "description": "Two years, Syrian dictator Bashar al-Assad jumped on a plane to Moscow as rebels stormed the capital Damascus after a lighting campaign across the country. Today, Syrians celebrate"
         }
       ]
     },
@@ -98,6 +98,31 @@
       "name": "Health",
       "items": [
         {
+          "title": "Study finds retraining the brain could help those with chronic pain",
+          "link": "https://www.npr.org/2026/12/09/nx-s1-6065245-e1/study-finds-retraining-the-brain-could-help-those-with-chronic-pain",
+          "description": "A study in Science Advances suggests that those with chronic back pain may gravitate toward a \"punishment-learning\" state, and that treatments encouraging brain flexibility may hel"
+        },
+        {
+          "title": "Are you shopping for ACA health insurance? Tell us about your experience",
+          "link": "https://www.npr.org/2026/12/09/g-s1-157512/aca-health-insurance-callout-27",
+          "description": "If you buy your own health insurance through the ACA or Obamacare marketplaces, tell us how you're managing your costs and options this year."
+        },
+        {
+          "title": "As drug prices spiral higher, patients face sobering choices",
+          "link": "https://www.npr.org/2026/12/09/nx-s1-6068292/high-drug-prices",
+          "description": "A pancreatic cancer pill that extends patients' lives costs nearly half a million dollars a year. And that's just the latest example. Where do these eye-popping prices leave patien"
+        },
+        {
+          "title": "Study finds retraining the brain could help those with chronic pain",
+          "link": "https://www.npr.org/2026/12/09/nx-s1-6065245/study-finds-retraining-the-brain-could-help-those-with-chronic-pain",
+          "description": "A study in Science Advances suggests that those with chronic back pain may gravitate towards a \"punishment-learning\" brain state, and that treatments that encourage the brain to be"
+        },
+        {
+          "title": "It's the first study to gauge what actually happened with HIV deaths after USAID cuts",
+          "link": "https://www.npr.org/2026/12/09/g-s1-158076/hiv-aids-usaid-zambia",
+          "description": "After numerous studies projected the possible impact of aid cuts, these researchers gathered actual numbers. Here's what they found."
+        },
+        {
           "title": "A 27-year-old died of Ebola. In the chaotic aftermath, nothing seemed to go right",
           "link": "https://www.npr.org/2026/12/08/g-s1-156810/ebola-death-burial-democratic-republic-of-congo",
           "description": "The burial team arrives. But there is no coffin. The response to an Ebola death in the Democratic Republic of Congo tests people's patience."
@@ -111,31 +136,6 @@
           "title": "Federal court blocks Trump administration's posting of unredacted 'USAID files'",
           "link": "https://www.npr.org/2026/12/07/g-s1-157890/trump-administration-usaid",
           "description": "That's how the Trump administration refers to unredacted emails and other USAID communications posted, including the names of agency employees and partners. The court ruling came o"
-        },
-        {
-          "title": "Holidays have you feeling bloated? Read this before reaching for supplements",
-          "link": "https://www.npr.org/2026/12/07/nx-s1-6048781/bloating-supplement-stomach-gas-research",
-          "description": "Gastroenterologists say social media has brought the common issue of bloating into the spotlight. Many ads and influencers praise supplements that promise better gut health and dig"
-        },
-        {
-          "title": "Infectious disease specialist discusses the risk for measles in adults",
-          "link": "https://www.npr.org/2026/12/07/nx-s1-6065390/infectious-disease-specialist-discusses-the-risk-of-measles-in-adults",
-          "description": "NPR's Michel Martin speaks with infectious disease specialist and epidemiologist Dr. Celine Gounder about adults that may be at a higher risk for measles."
-        },
-        {
-          "title": "People ask AI chatbots for diet advice. It could be making their eating disorders worse",
-          "link": "https://www.npr.org/2026/12/06/nx-s1-5985251/people-ask-ai-chatbots-for-diet-advice-it-could-be-making-their-eating-disorders-worse",
-          "description": "The advice people with eating disorders may get from AI chatbots could make their conditions worse."
-        },
-        {
-          "title": "Mortality gap between Black and white Americans has narrowed, research shows",
-          "link": "https://www.npr.org/2026/12/06/nx-s1-6062450/mortality-gap-between-black-and-white-americans-has-narrowed-research-shows",
-          "description": "NPR's Ayesha Rascoe speaks with Dr. Steven Woolf, who teaches health at Virginia Commonwealth University, about new research showing the mortality gap between Black and white Ameri"
-        },
-        {
-          "title": "Could a new treatment for West Nile and dengue come from\u2026 iguanas?",
-          "link": "https://www.npr.org/2026/12/06/nx-s1-6066552/new-treatment-virus-west-nile-dengue-iguanas",
-          "description": "An immune protein found in Iguanas has strong anti-dengue/yellow fever/west nile virus capabilities. It's a long way from being used in humans, but there's value in looking for ant"
         }
       ]
     }
