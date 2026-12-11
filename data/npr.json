@@ -1,49 +1,49 @@
 {
-  "updated": "2026-12-10T00:52:26.719303+00:00",
+  "updated": "2026-12-11T03:22:28.511405+00:00",
   "feeds": [
     {
       "id": "1001",
       "name": "Top stories",
       "items": [
         {
-          "title": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker",
-          "link": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary",
-          "description": "In a regulatory filing, the company said Huang also forfeited $189 million in shares and that multiple federal and state investigations are underway as a national security scandal "
+          "title": "A Birmingham exhibit highlights the 'sacred' U.S. history that exists beyond museums",
+          "link": "https://www.npr.org/2026/12/10/nx-s1-6028767/grassroots-movement-historic-preservation-civil-rights-birmingham",
+          "description": "The creator of an outdoor art exhibit in Birmingham, Ala., wants the public to think about what historical sites \u2014 even those that seem ordinary \u2014 are worth preserving."
         },
         {
-          "title": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
-          "link": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation",
-          "description": "The Federal Reserve raised its benchmark interest rate by a quarter percentage point in an effort to bring rising prices under control \u2014 despite President Trump's call for lower ra"
+          "title": "'I think I will know exactly how much I'm ready': Diane Rehm on choosing physician-assisted death",
+          "link": "https://www.npr.org/2026/12/10/nx-s1-6065742/diane-rehm-cancer-diagnosis-npr-interview-assisted-death-conversation-advocacy",
+          "description": "Legendary journalist Diane Rehm has been an advocate for physician-assisted death for years. Now, she is choosing it for herself."
         },
         {
-          "title": "Republicans are on divergent paths as they try to avoid another government shutdown",
-          "link": "https://www.npr.org/2026/12/09/nx-s1-6070659/government-funding-congress-shutdown",
-          "description": "With a shutdown deadline fast approaching, the House on Wednesday passed a narrowly-tailored stopgap plan to keep the government open, while the Senate struggled to make progress o"
+          "title": "Lawmakers call Nvidia scandal 'a counterintelligence catastrophe' after hearing",
+          "link": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing",
+          "description": "House Intelligence Committee members said CEO Jensen Huang's latest testimony left them with more questions than answers about his company's security and compliance practices."
         },
         {
-          "title": "Jensen Huang didn't start the leather jacket trend, and he won't end it either",
-          "link": "https://www.npr.org/2026/12/09/nx-s1-6068124/leather-jacket-jensen-huang-nvidia",
-          "description": "Before the Nvidia CEO traded his signature outerwear for blue cotton, he helped turn the black leather jacket into a Silicon Valley staple. Shoppers and menswear experts say its co"
+          "title": "Do mosquitoes like beer drinkers? Shun sunscreen users? An offbeat study dives in",
+          "link": "https://www.npr.org/2026/12/10/g-s1-158411/mosquitoes-beer-sunscreen-viruses",
+          "description": "At a Dutch music festival, researchers came up with an unusual plan to learn what attracts \u2014 and repels \u2014 skeeters. It involved human volunteers. Warning: This story could make you"
         },
         {
-          "title": "Hacks on water facilities more widespread than previously thought, new research finds",
-          "link": "https://www.npr.org/2026/12/09/nx-s1-6069939/cyberattack-water-facilities-research",
-          "description": "Cybersecurity experts say that hackers who compromised hundreds of water treatment facilities across the U.S. over the summer hit thousands of industrial devices in more than two d"
+          "title": "Census Bureau report undercuts Trump's bid to limit data for protecting LGBTQ+ rights",
+          "link": "https://www.npr.org/2026/12/10/nx-s1-6070909/lgbtq-statistics-sexual-orientation-gender-identity",
+          "description": "Trump officials proposed banning a census question on sexual orientation because of its \"sensitive nature.\" Newly released research shows it may not be harder to answer than common"
         },
         {
-          "title": "SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed",
-          "link": "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez",
-          "description": "The White House says judges shouldn't have a role in where to send migrants. And, the U.S. has indicted a Chinese executive, alleging he helped Megaspeed divert Nvidia tech to Chin"
+          "title": "The once-unthinkable idea gaining traction in college sports: collective bargaining",
+          "link": "https://www.npr.org/2026/12/10/nx-s1-6071661/collective-bargaining-college-sports-ncaa",
+          "description": "The idea of unionizing college athletes has long been dismissed as impractical. But as Congress debates a reform bill, one men's basketball team has put collective bargaining in th"
         },
         {
-          "title": "The best games of 2026, picked by NPR's staff",
-          "link": "https://www.npr.org/2026/12/09/nx-s1-6047514/best-games-2026-npr-gta-zelda",
-          "description": "NPR staff round up their favorite games from a year defined by Grand Theft Auto 6's titanic release."
+          "title": "Trump administration strips ABA's authority to accredit law schools",
+          "link": "https://www.npr.org/2026/12/10/nx-s1-6071683/trump-administration-strips-abas-authority-to-accredit-law-schools",
+          "description": "The U.S. Department of Education claims the American Bar Association lacks independence and has failed to comply with federal law."
         },
         {
-          "title": "Syrians celebrate the anniversary of the fall of a dictator",
-          "link": "https://www.npr.org/2026/12/09/nx-s1-6069812/syria-revolution-war-anniversary",
-          "description": "Two years, Syrian dictator Bashar al-Assad jumped on a plane to Moscow as rebels stormed the capital Damascus after a lighting campaign across the country. Today, Syrians celebrate"
+          "title": "Greetings from a Nairobi market, where the West's unwanted clothes begin a second life",
+          "link": "https://www.npr.org/2026/12/10/g-s1-158199/nairobi-gikomba-secondhand-clothing-market-kenya",
+          "description": "Ever wondered where the clothes you drop in a charity bin end up? Some of them \u2014 jeans, hoodies, wedding dresses, even winter gloves \u2014 come to Nairobi's Gikomba market and are sold"
         }
       ]
     },
@@ -98,6 +98,26 @@
       "name": "Health",
       "items": [
         {
+          "title": "The rising cost to fix VA electronic records puts Oracle's Larry Ellison in the hotseat",
+          "link": "https://www.npr.org/2026/12/10/nx-s1-6071876/the-rising-cost-to-fix-va-electronic-records-puts-oracles-larry-ellison-in-the-hotseat",
+          "description": "Larry Ellison of Oracle faced a House Committee about his company's $10 billion no-bid contract to modernize the VA's electronic health records \u2014 and why the price has gone up anot"
+        },
+        {
+          "title": "'I think I will know exactly how much I'm ready': Diane Rehm on choosing physician-assisted death",
+          "link": "https://www.npr.org/2026/12/10/nx-s1-6065742/diane-rehm-cancer-diagnosis-npr-interview-assisted-death-conversation-advocacy",
+          "description": "Legendary journalist Diane Rehm has been an advocate for physician-assisted death for years. Now, she is choosing it for herself."
+        },
+        {
+          "title": "Do mosquitoes like beer drinkers? Shun sunscreen users? An offbeat study dives in",
+          "link": "https://www.npr.org/2026/12/10/g-s1-158411/mosquitoes-beer-sunscreen-viruses",
+          "description": "At a Dutch music festival, researchers came up with an unusual plan to learn what attracts \u2014 and repels \u2014 skeeters. It involved human volunteers. Warning: This story could make you"
+        },
+        {
+          "title": "This California city already had a soda tax. Voters just agreed to double it",
+          "link": "https://www.npr.org/2026/12/10/nx-s1-6049119/this-california-city-already-had-a-soda-tax-voters-just-agreed-to-double-it",
+          "description": "Many midterm voters were motivated by concerns about inflation and affordability. But in Berkeley, Calif. voters chose to double an existing tax on sodas and sugary drinks."
+        },
+        {
           "title": "Study finds retraining the brain could help those with chronic pain",
           "link": "https://www.npr.org/2026/12/09/nx-s1-6065245-e1/study-finds-retraining-the-brain-could-help-those-with-chronic-pain",
           "description": "A study in Science Advances suggests that those with chronic back pain may gravitate toward a \"punishment-learning\" state, and that treatments encouraging brain flexibility may hel"
@@ -116,26 +136,6 @@
           "title": "Study finds retraining the brain could help those with chronic pain",
           "link": "https://www.npr.org/2026/12/09/nx-s1-6065245/study-finds-retraining-the-brain-could-help-those-with-chronic-pain",
           "description": "A study in Science Advances suggests that those with chronic back pain may gravitate towards a \"punishment-learning\" brain state, and that treatments that encourage the brain to be"
-        },
-        {
-          "title": "It's the first study to gauge what actually happened with HIV deaths after USAID cuts",
-          "link": "https://www.npr.org/2026/12/09/g-s1-158076/hiv-aids-usaid-zambia",
-          "description": "After numerous studies projected the possible impact of aid cuts, these researchers gathered actual numbers. Here's what they found."
-        },
-        {
-          "title": "A 27-year-old died of Ebola. In the chaotic aftermath, nothing seemed to go right",
-          "link": "https://www.npr.org/2026/12/08/g-s1-156810/ebola-death-burial-democratic-republic-of-congo",
-          "description": "The burial team arrives. But there is no coffin. The response to an Ebola death in the Democratic Republic of Congo tests people's patience."
-        },
-        {
-          "title": "Public health group releases new definition for measles-related death",
-          "link": "https://www.npr.org/2026/12/08/nx-s1-6068167/public-health-group-releases-new-definition-for-measles-related-death",
-          "description": "A group of state epidemiologists voted Monday on a definition of measles-related deaths. It's a significant move in the disagreement states and CDC have had over defining what is a"
-        },
-        {
-          "title": "Federal court blocks Trump administration's posting of unredacted 'USAID files'",
-          "link": "https://www.npr.org/2026/12/07/g-s1-157890/trump-administration-usaid",
-          "description": "That's how the Trump administration refers to unredacted emails and other USAID communications posted, including the names of agency employees and partners. The court ruling came o"
         }
       ]
     }
