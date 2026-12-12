@@ -1,49 +1,49 @@
 {
-  "updated": "2026-12-11T03:22:28.511405+00:00",
+  "updated": "2026-12-12T03:19:54.082373+00:00",
   "feeds": [
     {
       "id": "1001",
       "name": "Top stories",
       "items": [
         {
-          "title": "A Birmingham exhibit highlights the 'sacred' U.S. history that exists beyond museums",
-          "link": "https://www.npr.org/2026/12/10/nx-s1-6028767/grassroots-movement-historic-preservation-civil-rights-birmingham",
-          "description": "The creator of an outdoor art exhibit in Birmingham, Ala., wants the public to think about what historical sites \u2014 even those that seem ordinary \u2014 are worth preserving."
+          "title": "What we know about the Milwaukee Islamic center shooting",
+          "link": "https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque",
+          "description": "At least two people \u2014 including the suspected shooter \u2014 are dead after a shooting at the Islamic Da'wa Center in Milwaukee, Wisc., according to local law enforcement."
         },
         {
-          "title": "'I think I will know exactly how much I'm ready': Diane Rehm on choosing physician-assisted death",
-          "link": "https://www.npr.org/2026/12/10/nx-s1-6065742/diane-rehm-cancer-diagnosis-npr-interview-assisted-death-conversation-advocacy",
-          "description": "Legendary journalist Diane Rehm has been an advocate for physician-assisted death for years. Now, she is choosing it for herself."
+          "title": "For nine days, millions of Americans have been locked out of their retirement accounts",
+          "link": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage",
+          "description": "Principal Financial Group hasn't revealed the details behind the outage \u2014 and that's led to some criticism."
         },
         {
-          "title": "Lawmakers call Nvidia scandal 'a counterintelligence catastrophe' after hearing",
-          "link": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing",
-          "description": "House Intelligence Committee members said CEO Jensen Huang's latest testimony left them with more questions than answers about his company's security and compliance practices."
+          "title": "U.S. draw sets up Sweden showdown at 2027 Women's World Cup",
+          "link": "https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027",
+          "description": "The U.S. will face familiar rival Sweden and two other opponents in Group H when the 2027 FIFA Women's World Cup kicks off in Brazil next June. Here's what to know about the draw a"
         },
         {
-          "title": "Do mosquitoes like beer drinkers? Shun sunscreen users? An offbeat study dives in",
-          "link": "https://www.npr.org/2026/12/10/g-s1-158411/mosquitoes-beer-sunscreen-viruses",
-          "description": "At a Dutch music festival, researchers came up with an unusual plan to learn what attracts \u2014 and repels \u2014 skeeters. It involved human volunteers. Warning: This story could make you"
+          "title": "Milwaukee mosque was targeted in shooting by a 19-year-old gunman, authorities say",
+          "link": "https://www.npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center",
+          "description": "Milwaukee police chief Jeffrey Norman said authorities recovered multiple rifles, magazines and \"ballistic armor with a swastika on it\" belonging to the suspect at the scene."
         },
         {
-          "title": "Census Bureau report undercuts Trump's bid to limit data for protecting LGBTQ+ rights",
-          "link": "https://www.npr.org/2026/12/10/nx-s1-6070909/lgbtq-statistics-sexual-orientation-gender-identity",
-          "description": "Trump officials proposed banning a census question on sexual orientation because of its \"sensitive nature.\" Newly released research shows it may not be harder to answer than common"
+          "title": "Sports romance is scoring big right now \u2014 and real-life teams are trying to cash in",
+          "link": "https://www.npr.org/2026/12/11/nx-s1-6060359/sports-romance-books",
+          "description": "Move over free bobbleheads and t-shirts! Teams across men's sports are tapping into fiction \u2014 mostly romance and fantasy \u2014 in the hopes of earning new fans and revenue."
         },
         {
-          "title": "The once-unthinkable idea gaining traction in college sports: collective bargaining",
-          "link": "https://www.npr.org/2026/12/10/nx-s1-6071661/collective-bargaining-college-sports-ncaa",
-          "description": "The idea of unionizing college athletes has long been dismissed as impractical. But as Congress debates a reform bill, one men's basketball team has put collective bargaining in th"
+          "title": "Guggenheim Abu Dhabi opens, casting a light on global pop art",
+          "link": "https://www.npr.org/2026/12/11/g-s1-158936/abu-dhabi-guggenheim-uae-art",
+          "description": "Guggenheim Abu Dhabi museum opens to the public 20 years after its inception, revealing an architectural marvel with regional pieces alongside the giants of modern art."
         },
         {
-          "title": "Trump administration strips ABA's authority to accredit law schools",
-          "link": "https://www.npr.org/2026/12/10/nx-s1-6071683/trump-administration-strips-abas-authority-to-accredit-law-schools",
-          "description": "The U.S. Department of Education claims the American Bar Association lacks independence and has failed to comply with federal law."
+          "title": "Public Square: How a story about an election became a series about community",
+          "link": "https://www.npr.org/sections/the-picture-show/2026/12/11/g-s1-156834/how-a-story-about-election-became-series-about-community",
+          "description": "As a presidential election drew national attention to Wisconsin, photojournalist Joe Timmerman saw a different story emerge, one about belonging and the quiet work of building comm"
         },
         {
-          "title": "Greetings from a Nairobi market, where the West's unwanted clothes begin a second life",
-          "link": "https://www.npr.org/2026/12/10/g-s1-158199/nairobi-gikomba-secondhand-clothing-market-kenya",
-          "description": "Ever wondered where the clothes you drop in a charity bin end up? Some of them \u2014 jeans, hoodies, wedding dresses, even winter gloves \u2014 come to Nairobi's Gikomba market and are sold"
+          "title": "Indonesia elects new vice president as authorities probe alleged plot",
+          "link": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
+          "description": "This move is part of a broader realignment as Prabowo seeks to consolidate power. Several senior Widodo allies are being investigated for allegedly spying on Prabowo's calls."
         }
       ]
     },
@@ -98,6 +98,21 @@
       "name": "Health",
       "items": [
         {
+          "title": "Turn self doubt into love with a practice from Eat, Pray, Love's Elizabeth Gilbert",
+          "link": "https://www.npr.org/2026/12/11/nx-s1-6068158/self-doubt-love-yourself-elizabeth-gilbert",
+          "description": "The author has come through some tumultuous times by practicing a radical form of self love. She shares her techniques, including writing a heartfelt letter to yourself."
+        },
+        {
+          "title": "What does CVS breakup say about the state of U.S. healthcare?",
+          "link": "https://www.npr.org/2026/12/11/nx-s1-6068140/what-does-cvs-breakup-say-about-the-state-of-u-s-healthcare",
+          "description": "After spending billions of dollars to become a healthcare empire, CVS now wants to split its retail pharmacy from its health insurance side. What does it say about the state of U.S"
+        },
+        {
+          "title": "Annual respiratory virus season is here",
+          "link": "https://www.npr.org/2026/12/11/nx-s1-6067990/annual-respiratory-virus-season-is-here",
+          "description": "First, this year's flu season started early. Then, the usual menagerie of germs that can cause miserable colds returned. Now, the annual winter surge of COVID-19 appears to have be"
+        },
+        {
           "title": "The rising cost to fix VA electronic records puts Oracle's Larry Ellison in the hotseat",
           "link": "https://www.npr.org/2026/12/10/nx-s1-6071876/the-rising-cost-to-fix-va-electronic-records-puts-oracles-larry-ellison-in-the-hotseat",
           "description": "Larry Ellison of Oracle faced a House Committee about his company's $10 billion no-bid contract to modernize the VA's electronic health records \u2014 and why the price has gone up anot"
@@ -121,21 +136,6 @@
           "title": "Study finds retraining the brain could help those with chronic pain",
           "link": "https://www.npr.org/2026/12/09/nx-s1-6065245-e1/study-finds-retraining-the-brain-could-help-those-with-chronic-pain",
           "description": "A study in Science Advances suggests that those with chronic back pain may gravitate toward a \"punishment-learning\" state, and that treatments encouraging brain flexibility may hel"
-        },
-        {
-          "title": "Are you shopping for ACA health insurance? Tell us about your experience",
-          "link": "https://www.npr.org/2026/12/09/g-s1-157512/aca-health-insurance-callout-27",
-          "description": "If you buy your own health insurance through the ACA or Obamacare marketplaces, tell us how you're managing your costs and options this year."
-        },
-        {
-          "title": "As drug prices spiral higher, patients face sobering choices",
-          "link": "https://www.npr.org/2026/12/09/nx-s1-6068292/high-drug-prices",
-          "description": "A pancreatic cancer pill that extends patients' lives costs nearly half a million dollars a year. And that's just the latest example. Where do these eye-popping prices leave patien"
-        },
-        {
-          "title": "Study finds retraining the brain could help those with chronic pain",
-          "link": "https://www.npr.org/2026/12/09/nx-s1-6065245/study-finds-retraining-the-brain-could-help-those-with-chronic-pain",
-          "description": "A study in Science Advances suggests that those with chronic back pain may gravitate towards a \"punishment-learning\" brain state, and that treatments that encourage the brain to be"
         }
       ]
     }
