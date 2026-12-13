@@ -1,49 +1,49 @@
 {
-  "updated": "2026-12-12T03:19:54.082373+00:00",
+  "updated": "2026-12-13T01:58:55.827684+00:00",
   "feeds": [
     {
       "id": "1001",
       "name": "Top stories",
       "items": [
         {
-          "title": "What we know about the Milwaukee Islamic center shooting",
-          "link": "https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque",
-          "description": "At least two people \u2014 including the suspected shooter \u2014 are dead after a shooting at the Islamic Da'wa Center in Milwaukee, Wisc., according to local law enforcement."
+          "title": "How poetry can help you when you have a beauty emergency",
+          "link": "https://www.npr.org/2026/12/12/nx-s1-6070981/how-poetry-can-help-you-when-you-have-a-beauty-emergency",
+          "description": "NPR's Felix Contreras speaks with Maggie Smith, co-host of You Could Make This Beautiful from WBUR, a podcast about making life more beautiful through poetry."
         },
         {
-          "title": "For nine days, millions of Americans have been locked out of their retirement accounts",
-          "link": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage",
-          "description": "Principal Financial Group hasn't revealed the details behind the outage \u2014 and that's led to some criticism."
+          "title": "Why AOC's Senate bid didn't come as a surprise to those who were watching",
+          "link": "https://www.npr.org/2026/12/12/nx-s1-6076323/why-aocs-senate-bid-didnt-come-as-a-surprise-to-those-who-were-watching",
+          "description": "NPR's Felix Contreras speaks with political reporters, including the Wall Street Journal's Sabrina Rodriguez and Holly Otterbein of Axios, about the impact of Alexandria Ocasio-Cor"
         },
         {
-          "title": "U.S. draw sets up Sweden showdown at 2027 Women's World Cup",
-          "link": "https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027",
-          "description": "The U.S. will face familiar rival Sweden and two other opponents in Group H when the 2027 FIFA Women's World Cup kicks off in Brazil next June. Here's what to know about the draw a"
+          "title": "One of the biggest meteor showers of the year peaks Sunday. Here's how to see it",
+          "link": "https://www.npr.org/2026/12/12/nx-s1-6076837/geminids-meteor-shower-peaks",
+          "description": "Stargazers can expect to see around 50 to 150 Geminid meteors per hour under the best conditions, according to NASA."
         },
         {
-          "title": "Milwaukee mosque was targeted in shooting by a 19-year-old gunman, authorities say",
-          "link": "https://www.npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center",
-          "description": "Milwaukee police chief Jeffrey Norman said authorities recovered multiple rifles, magazines and \"ballistic armor with a swastika on it\" belonging to the suspect at the scene."
+          "title": "Nationwide rallies honor Jacky Liang, Chinese chef killed in the New York subway",
+          "link": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally",
+          "description": "Community groups across the country will hold a 42-second moment of silence for 42-year-old Liang Jie Cai, known as Jacky. The call to action follows a nationwide outcry surroundin"
         },
         {
-          "title": "Sports romance is scoring big right now \u2014 and real-life teams are trying to cash in",
-          "link": "https://www.npr.org/2026/12/11/nx-s1-6060359/sports-romance-books",
-          "description": "Move over free bobbleheads and t-shirts! Teams across men's sports are tapping into fiction \u2014 mostly romance and fantasy \u2014 in the hopes of earning new fans and revenue."
+          "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+          "link": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
+          "description": "Puigdemont, 63, had been a fugitive from Spanish justice until recently. He fled to Waterloo, Belgium in 2017 after Catalonia's independence referendum was declared unconstitutiona"
         },
         {
-          "title": "Guggenheim Abu Dhabi opens, casting a light on global pop art",
-          "link": "https://www.npr.org/2026/12/11/g-s1-158936/abu-dhabi-guggenheim-uae-art",
-          "description": "Guggenheim Abu Dhabi museum opens to the public 20 years after its inception, revealing an architectural marvel with regional pieces alongside the giants of modern art."
+          "title": "Perspective: Let the woman have her lobster salad!",
+          "link": "https://www.npr.org/2026/12/12/nx-s1-6067192/perspective-let-the-woman-have-her-lobster-salad",
+          "description": "Fashion designer and socialite Nicky Hilton Rothschild complained that her daughter's former nanny once requested a pricey lobster salad from a restaurant, and social media pinched"
         },
         {
-          "title": "Public Square: How a story about an election became a series about community",
-          "link": "https://www.npr.org/sections/the-picture-show/2026/12/11/g-s1-156834/how-a-story-about-election-became-series-about-community",
-          "description": "As a presidential election drew national attention to Wisconsin, photojournalist Joe Timmerman saw a different story emerge, one about belonging and the quiet work of building comm"
+          "title": "Milwaukee mosque shooting was a targeted attack; suspect killed at scene, police say",
+          "link": "https://www.npr.org/2026/12/12/nx-s1-6076374/milwaukee-mosque-shooting-was-a-targeted-attack-suspect-killed-at-scene-police-say",
+          "description": "A shooting at a mosque in Milwaukee, Wisconsin Friday was a targeted attack according to police. Police say the alleged shooter was killed by someone at the scene."
         },
         {
-          "title": "Indonesia elects new vice president as authorities probe alleged plot",
-          "link": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
-          "description": "This move is part of a broader realignment as Prabowo seeks to consolidate power. Several senior Widodo allies are being investigated for allegedly spying on Prabowo's calls."
+          "title": "Data centers are eyesores. Better design could help more than just their looks",
+          "link": "https://www.npr.org/2026/12/12/nx-s1-6068166/ai-data-center-design-architecture",
+          "description": "From bright blue walls in Virginia to barn-inspired siding in Ohio, developers are trying to make massive data centers more attractive. But experts and neighbors say good design mu"
         }
       ]
     },
@@ -51,6 +51,11 @@
       "id": "1007",
       "name": "Science",
       "items": [
+        {
+          "title": "One of the biggest meteor showers of the year peaks Sunday. Here's how to see it",
+          "link": "https://www.npr.org/2026/12/12/nx-s1-6076837/geminids-meteor-shower-peaks",
+          "description": "Stargazers can expect to see around 50 to 150 Geminid meteors per hour under the best conditions, according to NASA."
+        },
         {
           "title": "Trump cut funding for an Arctic climate report. Scientists produced it anyway",
           "link": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic",
@@ -85,11 +90,6 @@
           "title": "Researchers use seabirds as spies to learn how many are being killed by fishing boats",
           "link": "https://www.npr.org/2026/11/30/nx-s1-6053180/researchers-use-seabirds-as-spies-to-learn-how-many-are-being-killed-by-fishing-boats",
           "description": "Fishing vessels attract a lot of attention from seabirds looking for a meal. Such encounters can be fatal for the birds. researchers have revealed the level of risk by enlisting bi"
-        },
-        {
-          "title": "Anthropic has found a theoretical way to crack advanced encryption",
-          "link": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
-          "description": "Experts say the attack poses no immediate risk to the public. But it reveals a potential vulnerability that some worry could eventually be exploited."
         }
       ]
     },
@@ -97,6 +97,16 @@
       "id": "1128",
       "name": "Health",
       "items": [
+        {
+          "title": "Women drivers love these autorickshaws. So does Prince William's Earthshot Prize",
+          "link": "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws",
+          "description": "The makers of this electric rickshaw were one of the 2026 Earthshot Prize winners. It doesn't pollute like the gas-powered version. Drivers love saving money on fuel. In a male-dom"
+        },
+        {
+          "title": "When people with eating disorders turn to AI chatbots, 'sick choices' can happen",
+          "link": "https://www.npr.org/2026/12/12/nx-s1-6068150/eating-disorders-open-ai-chatgpt-gemini-claude",
+          "description": "A growing number of people have called the National Alliance for Eating Disorders helpline, saying chatbots reinforced their disordered eating habits."
+        },
         {
           "title": "Turn self doubt into love with a practice from Eat, Pray, Love's Elizabeth Gilbert",
           "link": "https://www.npr.org/2026/12/11/nx-s1-6068158/self-doubt-love-yourself-elizabeth-gilbert",
@@ -126,16 +136,6 @@
           "title": "Do mosquitoes like beer drinkers? Shun sunscreen users? An offbeat study dives in",
           "link": "https://www.npr.org/2026/12/10/g-s1-158411/mosquitoes-beer-sunscreen-viruses",
           "description": "At a Dutch music festival, researchers came up with an unusual plan to learn what attracts \u2014 and repels \u2014 skeeters. It involved human volunteers. Warning: This story could make you"
-        },
-        {
-          "title": "This California city already had a soda tax. Voters just agreed to double it",
-          "link": "https://www.npr.org/2026/12/10/nx-s1-6049119/this-california-city-already-had-a-soda-tax-voters-just-agreed-to-double-it",
-          "description": "Many midterm voters were motivated by concerns about inflation and affordability. But in Berkeley, Calif. voters chose to double an existing tax on sodas and sugary drinks."
-        },
-        {
-          "title": "Study finds retraining the brain could help those with chronic pain",
-          "link": "https://www.npr.org/2026/12/09/nx-s1-6065245-e1/study-finds-retraining-the-brain-could-help-those-with-chronic-pain",
-          "description": "A study in Science Advances suggests that those with chronic back pain may gravitate toward a \"punishment-learning\" state, and that treatments encouraging brain flexibility may hel"
         }
       ]
     }
