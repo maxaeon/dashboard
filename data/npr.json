@@ -1,49 +1,49 @@
 {
-  "updated": "2026-12-13T01:58:55.827684+00:00",
+  "updated": "2026-12-14T01:52:14.413486+00:00",
   "feeds": [
     {
       "id": "1001",
       "name": "Top stories",
       "items": [
         {
-          "title": "How poetry can help you when you have a beauty emergency",
-          "link": "https://www.npr.org/2026/12/12/nx-s1-6070981/how-poetry-can-help-you-when-you-have-a-beauty-emergency",
-          "description": "NPR's Felix Contreras speaks with Maggie Smith, co-host of You Could Make This Beautiful from WBUR, a podcast about making life more beautiful through poetry."
+          "title": "After 8 days on the lam in an Indian forest, an escaped tiger has been captured",
+          "link": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
+          "description": "The tiger killed two people before being brought to the wildlife rescue center, according to Indian officials."
         },
         {
-          "title": "Why AOC's Senate bid didn't come as a surprise to those who were watching",
-          "link": "https://www.npr.org/2026/12/12/nx-s1-6076323/why-aocs-senate-bid-didnt-come-as-a-surprise-to-those-who-were-watching",
-          "description": "NPR's Felix Contreras speaks with political reporters, including the Wall Street Journal's Sabrina Rodriguez and Holly Otterbein of Axios, about the impact of Alexandria Ocasio-Cor"
+          "title": "New York Archbishop named among Pope Leo's first new cardinals",
+          "link": "https://www.npr.org/2026/12/13/nx-s1-6077452/new-york-archbishop-named-among-pope-leos-first-new-cardinals",
+          "description": "Pope Leo XIV said Sunday that seven men will be made cardinals in February, including New York Archbishop Ronald Hicks."
         },
         {
-          "title": "One of the biggest meteor showers of the year peaks Sunday. Here's how to see it",
-          "link": "https://www.npr.org/2026/12/12/nx-s1-6076837/geminids-meteor-shower-peaks",
-          "description": "Stargazers can expect to see around 50 to 150 Geminid meteors per hour under the best conditions, according to NASA."
+          "title": "Lee Majors, who starred in 'The Fall Guy' and 'The Six Million Dollar Man,' has died",
+          "link": "https://www.npr.org/2026/12/13/nx-s1-105577/lee-majors-six-million-dollar-man-actor-died",
+          "description": "In The Six Million Dollar Man, Majors played Steve Austin, an astronaut who receives bionic implants that give him superhuman strength. At first, he wasn't sure he wanted the role."
         },
         {
-          "title": "Nationwide rallies honor Jacky Liang, Chinese chef killed in the New York subway",
-          "link": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally",
-          "description": "Community groups across the country will hold a 42-second moment of silence for 42-year-old Liang Jie Cai, known as Jacky. The call to action follows a nationwide outcry surroundin"
+          "title": "A 116-year-old Pennsylvania woman has been named the world's oldest person",
+          "link": "https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116",
+          "description": "Naomi Whitehead becomes the first American to be named the world's oldest person in over a decade."
         },
         {
-          "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
-          "link": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
-          "description": "Puigdemont, 63, had been a fugitive from Spanish justice until recently. He fled to Waterloo, Belgium in 2017 after Catalonia's independence referendum was declared unconstitutiona"
+          "title": "Judge blocks Trump's DC golf course redo, in latest setback for the president's Washington revamp",
+          "link": "https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo",
+          "description": "A federal judge issued a preliminary injunction to halt potential work the Trump administration planned for Washington's historic East Potomac Park golf course, citing recent admin"
         },
         {
-          "title": "Perspective: Let the woman have her lobster salad!",
-          "link": "https://www.npr.org/2026/12/12/nx-s1-6067192/perspective-let-the-woman-have-her-lobster-salad",
-          "description": "Fashion designer and socialite Nicky Hilton Rothschild complained that her daughter's former nanny once requested a pricey lobster salad from a restaurant, and social media pinched"
+          "title": "Protest against Israel's new government leads to arrests",
+          "link": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government",
+          "description": "Police in Israel arrested people blocking Tel Aviv's main highway during protest against Gadi Eisenkot's new government, while pro-government rally expressed relief at Benjamin Net"
         },
         {
-          "title": "Milwaukee mosque shooting was a targeted attack; suspect killed at scene, police say",
-          "link": "https://www.npr.org/2026/12/12/nx-s1-6076374/milwaukee-mosque-shooting-was-a-targeted-attack-suspect-killed-at-scene-police-say",
-          "description": "A shooting at a mosque in Milwaukee, Wisconsin Friday was a targeted attack according to police. Police say the alleged shooter was killed by someone at the scene."
+          "title": "He went to buy a couch; that's when he found out he could be sent back to prison",
+          "link": "https://www.npr.org/2026/12/13/nx-s1-6065237/supreme-court-ruling-prison",
+          "description": "Rodney Taylor is one of 13 people who face a return to prison after the high court limited who qualifies for compassionate release. White House clemency is the only real way to for"
         },
         {
-          "title": "Data centers are eyesores. Better design could help more than just their looks",
-          "link": "https://www.npr.org/2026/12/12/nx-s1-6068166/ai-data-center-design-architecture",
-          "description": "From bright blue walls in Virginia to barn-inspired siding in Ohio, developers are trying to make massive data centers more attractive. But experts and neighbors say good design mu"
+          "title": "This Paralympian fled Afghanistan in 2021. Now he welcomes refugees to the U.S.",
+          "link": "https://www.npr.org/2026/12/13/nx-s1-6060208/refugee-afghanistan",
+          "description": "Muhammad Bilal helps resettle people in the U.S. He doesn't let the fact that his country is banned impact how he greets newcomers. He tells them, \"you will have lots of opportunit"
         }
       ]
     },
@@ -98,6 +98,11 @@
       "name": "Health",
       "items": [
         {
+          "title": "A nun accused a bishop of rape. Now she's started a clothing brand 'Stand By Me'",
+          "link": "https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing",
+          "description": "A court found the bishop innocent. Her order shunned her. The nun stands by her story. And she found people to stand by her, who helped her launch a clothing brand to survive. You "
+        },
+        {
           "title": "Women drivers love these autorickshaws. So does Prince William's Earthshot Prize",
           "link": "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws",
           "description": "The makers of this electric rickshaw were one of the 2026 Earthshot Prize winners. It doesn't pollute like the gas-powered version. Drivers love saving money on fuel. In a male-dom"
@@ -131,11 +136,6 @@
           "title": "'I think I will know exactly how much I'm ready': Diane Rehm on choosing physician-assisted death",
           "link": "https://www.npr.org/2026/12/10/nx-s1-6065742/diane-rehm-cancer-diagnosis-npr-interview-assisted-death-conversation-advocacy",
           "description": "Legendary journalist Diane Rehm has been an advocate for physician-assisted death for years. Now, she is choosing it for herself."
-        },
-        {
-          "title": "Do mosquitoes like beer drinkers? Shun sunscreen users? An offbeat study dives in",
-          "link": "https://www.npr.org/2026/12/10/g-s1-158411/mosquitoes-beer-sunscreen-viruses",
-          "description": "At a Dutch music festival, researchers came up with an unusual plan to learn what attracts \u2014 and repels \u2014 skeeters. It involved human volunteers. Warning: This story could make you"
         }
       ]
     }
