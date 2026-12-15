@@ -1,49 +1,49 @@
 {
-  "updated": "2026-12-14T01:52:14.413486+00:00",
+  "updated": "2026-12-15T07:37:31.874610+00:00",
   "feeds": [
     {
       "id": "1001",
       "name": "Top stories",
       "items": [
         {
-          "title": "After 8 days on the lam in an Indian forest, an escaped tiger has been captured",
-          "link": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
-          "description": "The tiger killed two people before being brought to the wildlife rescue center, according to Indian officials."
+          "title": "Supreme Court leaves in place laws requiring Ten Commandments in public schools",
+          "link": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments",
+          "description": "The court defied expectations by leaving these laws in Texas and Louisiana alone. In Texas, the law mandates the Commandments in classrooms must be the King James version."
         },
         {
-          "title": "New York Archbishop named among Pope Leo's first new cardinals",
-          "link": "https://www.npr.org/2026/12/13/nx-s1-6077452/new-york-archbishop-named-among-pope-leos-first-new-cardinals",
-          "description": "Pope Leo XIV said Sunday that seven men will be made cardinals in February, including New York Archbishop Ronald Hicks."
+          "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
+          "link": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
+          "description": "Chief Raoni Metuktire became a global symbol of the fight to protect the Amazon and Indigenous rights over decades of advocacy."
         },
         {
-          "title": "Lee Majors, who starred in 'The Fall Guy' and 'The Six Million Dollar Man,' has died",
-          "link": "https://www.npr.org/2026/12/13/nx-s1-105577/lee-majors-six-million-dollar-man-actor-died",
-          "description": "In The Six Million Dollar Man, Majors played Steve Austin, an astronaut who receives bionic implants that give him superhuman strength. At first, he wasn't sure he wanted the role."
+          "title": "Cosmic ray neutron sensors sound like sci-fi. They're real and a boon to humans",
+          "link": "https://www.npr.org/2026/12/14/nx-s1-6019128/water-drought-climate-change-cosmic-ray-neutron-sensors",
+          "description": "This emerging technology can measure soil moisture \u2014 a tremendous benefit when it comes to recovery from wildfires and raising crops in a drought."
         },
         {
-          "title": "A 116-year-old Pennsylvania woman has been named the world's oldest person",
-          "link": "https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116",
-          "description": "Naomi Whitehead becomes the first American to be named the world's oldest person in over a decade."
+          "title": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
+          "link": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
+          "description": "Three years after Hamas launched attacks from Gaza, Israel's new Prime Minister Gadi Eisenkot has launched a long-delayed independent investigation into the country's intelligence "
         },
         {
-          "title": "Judge blocks Trump's DC golf course redo, in latest setback for the president's Washington revamp",
-          "link": "https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo",
-          "description": "A federal judge issued a preliminary injunction to halt potential work the Trump administration planned for Washington's historic East Potomac Park golf course, citing recent admin"
+          "title": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
+          "link": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing",
+          "description": "World leaders are expected to talk about key issues, including artificial intelligence, at the summit. And, today's hearing comes after Trump attempted to fire Cook over mortgage f"
         },
         {
-          "title": "Protest against Israel's new government leads to arrests",
-          "link": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government",
-          "description": "Police in Israel arrested people blocking Tel Aviv's main highway during protest against Gadi Eisenkot's new government, while pro-government rally expressed relief at Benjamin Net"
+          "title": "Meat grown from animal cells is showing up on menus. What is it?",
+          "link": "https://www.npr.org/2026/12/14/nx-s1-6071930/chicken-lab-meat-cultivated-cells",
+          "description": "Cultivated meat \u2014 which is grown in the lab with no live animals \u2014 is entering some restaurants for consumption but also being met with questions and in some cases opposition."
         },
         {
-          "title": "He went to buy a couch; that's when he found out he could be sent back to prison",
-          "link": "https://www.npr.org/2026/12/13/nx-s1-6065237/supreme-court-ruling-prison",
-          "description": "Rodney Taylor is one of 13 people who face a return to prison after the high court limited who qualifies for compassionate release. White House clemency is the only real way to for"
+          "title": "Father remembers son killed in Milwaukee mosque shooting",
+          "link": "https://www.npr.org/2026/12/14/nx-s1-6077427/father-remembers-son-killed-in-milwaukee-mosque-shooting",
+          "description": "Leila Fadel speaks with Yaseen Domineck, whose son was killed guarding the Islamic Dawah Center in Milwaukee."
         },
         {
-          "title": "This Paralympian fled Afghanistan in 2021. Now he welcomes refugees to the U.S.",
-          "link": "https://www.npr.org/2026/12/13/nx-s1-6060208/refugee-afghanistan",
-          "description": "Muhammad Bilal helps resettle people in the U.S. He doesn't let the fact that his country is banned impact how he greets newcomers. He tells them, \"you will have lots of opportunit"
+          "title": "Trump's Florida G20 summit begins Monday with some notable absences",
+          "link": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit",
+          "description": "The Saudi Crown Prince is missing this year's summit. Russian President Vladimir Putin will only attend virtually, while Trump has barred South Africa's President Cyril Ramaphosa."
         }
       ]
     },
@@ -51,6 +51,11 @@
       "id": "1007",
       "name": "Science",
       "items": [
+        {
+          "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
+          "link": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
+          "description": "Chief Raoni Metuktire became a global symbol of the fight to protect the Amazon and Indigenous rights over decades of advocacy."
+        },
         {
           "title": "One of the biggest meteor showers of the year peaks Sunday. Here's how to see it",
           "link": "https://www.npr.org/2026/12/12/nx-s1-6076837/geminids-meteor-shower-peaks",
@@ -85,11 +90,6 @@
           "title": "Could a new treatment for West Nile and dengue come from\u2026 iguanas?",
           "link": "https://www.npr.org/2026/12/06/nx-s1-6066552/new-treatment-virus-west-nile-dengue-iguanas",
           "description": "An immune protein found in Iguanas has strong anti-dengue/yellow fever/west nile virus capabilities. It's a long way from being used in humans, but there's value in looking for ant"
-        },
-        {
-          "title": "Researchers use seabirds as spies to learn how many are being killed by fishing boats",
-          "link": "https://www.npr.org/2026/11/30/nx-s1-6053180/researchers-use-seabirds-as-spies-to-learn-how-many-are-being-killed-by-fishing-boats",
-          "description": "Fishing vessels attract a lot of attention from seabirds looking for a meal. Such encounters can be fatal for the birds. researchers have revealed the level of risk by enlisting bi"
         }
       ]
     },
@@ -97,6 +97,16 @@
       "id": "1128",
       "name": "Health",
       "items": [
+        {
+          "title": "Cosmic ray neutron sensors sound like sci-fi. They're real and a boon to humans",
+          "link": "https://www.npr.org/2026/12/14/nx-s1-6019128/water-drought-climate-change-cosmic-ray-neutron-sensors",
+          "description": "This emerging technology can measure soil moisture \u2014 a tremendous benefit when it comes to recovery from wildfires and raising crops in a drought."
+        },
+        {
+          "title": "Meat grown from animal cells is showing up on menus. What is it?",
+          "link": "https://www.npr.org/2026/12/14/nx-s1-6071930/chicken-lab-meat-cultivated-cells",
+          "description": "Cultivated meat \u2014 which is grown in the lab with no live animals \u2014 is entering some restaurants for consumption but also being met with questions and in some cases opposition."
+        },
         {
           "title": "A nun accused a bishop of rape. Now she's started a clothing brand 'Stand By Me'",
           "link": "https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing",
@@ -126,16 +136,6 @@
           "title": "Annual respiratory virus season is here",
           "link": "https://www.npr.org/2026/12/11/nx-s1-6067990/annual-respiratory-virus-season-is-here",
           "description": "First, this year's flu season started early. Then, the usual menagerie of germs that can cause miserable colds returned. Now, the annual winter surge of COVID-19 appears to have be"
-        },
-        {
-          "title": "The rising cost to fix VA electronic records puts Oracle's Larry Ellison in the hotseat",
-          "link": "https://www.npr.org/2026/12/10/nx-s1-6071876/the-rising-cost-to-fix-va-electronic-records-puts-oracles-larry-ellison-in-the-hotseat",
-          "description": "Larry Ellison of Oracle faced a House Committee about his company's $10 billion no-bid contract to modernize the VA's electronic health records \u2014 and why the price has gone up anot"
-        },
-        {
-          "title": "'I think I will know exactly how much I'm ready': Diane Rehm on choosing physician-assisted death",
-          "link": "https://www.npr.org/2026/12/10/nx-s1-6065742/diane-rehm-cancer-diagnosis-npr-interview-assisted-death-conversation-advocacy",
-          "description": "Legendary journalist Diane Rehm has been an advocate for physician-assisted death for years. Now, she is choosing it for herself."
         }
       ]
     }
