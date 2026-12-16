@@ -1,49 +1,49 @@
 {
-  "updated": "2026-12-15T07:37:31.874610+00:00",
+  "updated": "2026-12-16T04:44:18.820273+00:00",
   "feeds": [
     {
       "id": "1001",
       "name": "Top stories",
       "items": [
         {
-          "title": "Supreme Court leaves in place laws requiring Ten Commandments in public schools",
-          "link": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments",
-          "description": "The court defied expectations by leaving these laws in Texas and Louisiana alone. In Texas, the law mandates the Commandments in classrooms must be the King James version."
+          "title": "Supreme Court denies Washington teen's request to ban trans athletes in school sports",
+          "link": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state",
+          "description": "For almost 20 years, Washington state law has allowed transgender athletes to compete in public school sports based on their gender identity."
         },
         {
-          "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
-          "link": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
-          "description": "Chief Raoni Metuktire became a global symbol of the fight to protect the Amazon and Indigenous rights over decades of advocacy."
+          "title": "BBC lawyers to question Trump under oath next month in defamation case",
+          "link": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
+          "description": "While he has testified in lawsuits numerous times, it will be the first time Trump has been deposed for any litigation while serving in office."
         },
         {
-          "title": "Cosmic ray neutron sensors sound like sci-fi. They're real and a boon to humans",
-          "link": "https://www.npr.org/2026/12/14/nx-s1-6019128/water-drought-climate-change-cosmic-ray-neutron-sensors",
-          "description": "This emerging technology can measure soil moisture \u2014 a tremendous benefit when it comes to recovery from wildfires and raising crops in a drought."
+          "title": "Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability",
+          "link": "https://www.npr.org/2026/12/15/nx-s1-6068123/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-that-delivers-long-term-stability",
+          "description": "Farmers are pressing Congress to pass a five year Farm Bill by the end of the week. But some think the bi-partisan agreement doesn't do enough to address the longer term economic v"
         },
         {
-          "title": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
-          "link": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
-          "description": "Three years after Hamas launched attacks from Gaza, Israel's new Prime Minister Gadi Eisenkot has launched a long-delayed independent investigation into the country's intelligence "
+          "title": "Saddam Hussein's interrogator reveals intimate details about the fallen dictator",
+          "link": "https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro",
+          "description": "FBI agent George Piro spent six months in Iraq with Saddam. His memoir paints a portrait of a complicated man who wrote poetry and was afraid of flying \u2014 and also committed crimes "
         },
         {
-          "title": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
-          "link": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing",
-          "description": "World leaders are expected to talk about key issues, including artificial intelligence, at the summit. And, today's hearing comes after Trump attempted to fire Cook over mortgage f"
+          "title": "Takeaways from the Trump-hosted G20 summit",
+          "link": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
+          "description": "Trump, who is hosting the summit, is expected to hold a press conference and meet with Chinese leader Xi Jinping one-on-one."
         },
         {
-          "title": "Meat grown from animal cells is showing up on menus. What is it?",
-          "link": "https://www.npr.org/2026/12/14/nx-s1-6071930/chicken-lab-meat-cultivated-cells",
-          "description": "Cultivated meat \u2014 which is grown in the lab with no live animals \u2014 is entering some restaurants for consumption but also being met with questions and in some cases opposition."
+          "title": "A politician said Jesus' family would be arrested by ICE. A fierce debate ensued",
+          "link": "https://www.npr.org/2026/12/15/nx-s1-6079848/a-politician-said-jesus-family-would-be-arrested-by-ice-a-fierce-debate-ensued",
+          "description": "\"If the Holy Family came to America today, Joseph would be picked up by ICE on his way to work,\" said Senator-elect James Talarico of Texas. That comment led to pushback from ICE a"
         },
         {
-          "title": "Father remembers son killed in Milwaukee mosque shooting",
-          "link": "https://www.npr.org/2026/12/14/nx-s1-6077427/father-remembers-son-killed-in-milwaukee-mosque-shooting",
-          "description": "Leila Fadel speaks with Yaseen Domineck, whose son was killed guarding the Islamic Dawah Center in Milwaukee."
+          "title": "Rescuers in India race to reach dozens trapped underground after mine blast",
+          "link": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
+          "description": "The explosion Sunday evening ripped through the mine in the state's Kulti area near the city of Asansol."
         },
         {
-          "title": "Trump's Florida G20 summit begins Monday with some notable absences",
-          "link": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit",
-          "description": "The Saudi Crown Prince is missing this year's summit. Russian President Vladimir Putin will only attend virtually, while Trump has barred South Africa's President Cyril Ramaphosa."
+          "title": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing",
+          "link": "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai",
+          "description": "Trump barred South Africa's President Cyril Ramaphosa from the summit after a dispute over race politics. And, a 17-year-old is facing second-degree murder charges for the fatal at"
         }
       ]
     },
@@ -51,6 +51,21 @@
       "id": "1007",
       "name": "Science",
       "items": [
+        {
+          "title": "Science has debunked the so-called 'curse of the drummer'",
+          "link": "https://www.npr.org/2026/12/15/nx-s1-6075936/science-has-debunked-the-so-called-curse-of-the-drummer",
+          "description": "In the 1984 movie This Is Spinal Tap, the band's drummers die mysterious, premature deaths. Scientists took a look at whether the \"curse of the drummer\" holds up in real-world meta"
+        },
+        {
+          "title": "'Very random': Trump's Truth Social venture is merging with a nuclear fusion company",
+          "link": "https://www.npr.org/2026/12/15/nx-s1-6078608/truth-social-trump-media-tmtg-merger-tae-technologies-nuclear-fusion",
+          "description": "Trump Media, which runs Truth Social, is merging with a nuclear fusion company called TAE Technologies. It's a deal that not many \u2013 in Wall Street or in nuclear fusion \u2013 seem to un"
+        },
+        {
+          "title": "A North Carolina county uses a dog to smell for water pollution",
+          "link": "https://www.npr.org/2026/12/14/nx-s1-6068176/a-dog-is-used-to-smell-for-water-pollution-by-a-north-carolina-county",
+          "description": "Waste water pollution can be hard to detect. In one North Carolina county, a dog is helping out."
+        },
         {
           "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
           "link": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
@@ -75,21 +90,6 @@
           "title": "Scientists install sensors in Lake Superior to spot and study 'ghost particles'",
           "link": "https://www.npr.org/2026/12/08/nx-s1-6052466/scientists-install-sensors-in-lake-superior-to-spot-and-study-ghost-particles",
           "description": "Scientists are hunting for neutrinos deep in Lake Superior. The tiny packets of energy are sometimes called \"ghost particles\" because they're so difficult to spot and study."
-        },
-        {
-          "title": "First images from NASA's Roman Space Telescope capture the universe like never before",
-          "link": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos",
-          "description": "NASA has released the first images from its Nancy Grace Roman Space Telescope during the American Geophysical Union annual meeting on Monday."
-        },
-        {
-          "title": "This 'structural marvel' is likely sitting in your fridge right now",
-          "link": "https://www.npr.org/2026/12/07/nx-s1-6060824/this-structural-marvel-is-likely-sitting-in-your-fridge-right-now",
-          "description": "A new study explores a feat of evolution and engineering that most of us have in our fridge: the bird egg."
-        },
-        {
-          "title": "Could a new treatment for West Nile and dengue come from\u2026 iguanas?",
-          "link": "https://www.npr.org/2026/12/06/nx-s1-6066552/new-treatment-virus-west-nile-dengue-iguanas",
-          "description": "An immune protein found in Iguanas has strong anti-dengue/yellow fever/west nile virus capabilities. It's a long way from being used in humans, but there's value in looking for ant"
         }
       ]
     },
@@ -97,6 +97,11 @@
       "id": "1128",
       "name": "Health",
       "items": [
+        {
+          "title": "How Indiana businesses got Republicans and Democrats to tackle hospital prices",
+          "link": "https://www.npr.org/2026/12/15/nx-s1-6068285/health-care-cost-control-indiana",
+          "description": "Pushed by business leaders struggling with healthcare costs, Indiana enacted a law that threatens the tax-exempt status of large hospital systems that don't meet price limits set b"
+        },
         {
           "title": "Cosmic ray neutron sensors sound like sci-fi. They're real and a boon to humans",
           "link": "https://www.npr.org/2026/12/14/nx-s1-6019128/water-drought-climate-change-cosmic-ray-neutron-sensors",
@@ -131,11 +136,6 @@
           "title": "What does CVS breakup say about the state of U.S. healthcare?",
           "link": "https://www.npr.org/2026/12/11/nx-s1-6068140/what-does-cvs-breakup-say-about-the-state-of-u-s-healthcare",
           "description": "After spending billions of dollars to become a healthcare empire, CVS now wants to split its retail pharmacy from its health insurance side. What does it say about the state of U.S"
-        },
-        {
-          "title": "Annual respiratory virus season is here",
-          "link": "https://www.npr.org/2026/12/11/nx-s1-6067990/annual-respiratory-virus-season-is-here",
-          "description": "First, this year's flu season started early. Then, the usual menagerie of germs that can cause miserable colds returned. Now, the annual winter surge of COVID-19 appears to have be"
         }
       ]
     }
