@@ -1,49 +1,49 @@
 {
-  "updated": "2026-12-17T16:30:11.625225+00:00",
+  "updated": "2026-12-18T16:13:11.020474+00:00",
   "feeds": [
     {
       "id": "1001",
       "name": "Top stories",
       "items": [
         {
-          "title": "After taking abortion pills, most who go to the doctor want to be sure it worked",
-          "link": "https://www.npr.org/2026/12/17/nx-s1-6070804/abortion-mifepristone-misoprostol-guttmacher",
-          "description": "A new study challenges a key claim from anti-abortion rights advocates about follow-up care after telemedicine abortion access."
+          "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
+          "link": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
+          "description": "The legislation includes several other SNAP-related provisions, such as allowing recipients to purchase hot rotisserie chickens using their food benefits."
         },
         {
-          "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
-          "link": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
-          "description": "President Trump's veto came just before the transparency bill would have become law. And, Trump says the U.S. should replace him as the lawsuit's defendant because he made the stat"
+          "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
+          "link": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
+          "description": "The provision that makes up part of the 2026 farm bill could slightly lower gasoline costs; it's also a boost for the agricultural sector."
         },
         {
-          "title": "Forget the resolutions. 5 shifts to unlock joy",
-          "link": "https://www.npr.org/2026/12/17/nx-s1-5996691/2027-resolutions-happiness-mindset-robert-waldinger",
-          "description": "This New Year's instead of trying to optimize your life, learn what it means to \"rest in what you already have.\" Here's advice for shifting your mindset from a psychiatrist and Zen"
+          "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
+          "link": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
+          "description": "The Kentucky Republican was praised by colleagues on both sides of the aisle for his efforts to release the files in the Jeffrey Epstein case."
         },
         {
-          "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
-          "link": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
-          "description": "Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from"
+          "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
+          "link": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
+          "description": "A longtime air traffic controller alleges the FAA's rushed implementation of a new AI-enhanced software system puts air travelers at risk. The whistleblower went public in a letter"
         },
         {
-          "title": "'Walking soccer' keeps athletes on the field into old age",
-          "link": "https://www.npr.org/2026/12/17/nx-s1-6078883/walking-soccer-senior-athletes-old-age-movement-aging",
-          "description": "The sport, which has now caught on worldwide, is designed to reap all the benefits of soccer (the exercise, social connections, and fun) while minimizing the risk of injury."
+          "title": "'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy",
+          "link": "https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt",
+          "description": "Luca Guadagnino's film shrewdly packages this AI tale as a tech-bro frat-house comedy \u2014 replete with coding, gaming, trash talk and testosterone."
         },
         {
-          "title": "The 'China Shock' led to mass layoffs in the 2000s. How can the U.S. better prepare for AI?",
-          "link": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai",
-          "description": "Offshoring jobs to China led to mass layoffs in the 2000s and helped trigger a decade of political upheaval. How can the U.S. better prepare today's workforce for potential AI job "
+          "title": "Remembering artist, writer and filmmaker Frank Miller",
+          "link": "https://www.npr.org/2026/12/18/nx-s1-6083906/remembering-artist-writer-and-filmmaker-frank-miller",
+          "description": "Miller, who died Dec. 6, wrote influential series for both the Marvel and DC Comics franchises. His credits include Sin City, The Amazing Spider-Man and Daredevil. Originally broad"
         },
         {
-          "title": "WATCH LIVE: Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal",
-          "link": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
-          "description": "Lutnick will be questioned about how the Trump administration enforced export controls and what senior officials knew about chip smuggling to China, amid the ongoing scandal surrou"
+          "title": "The organization Charlie Kirk founded looks to a post-Trump future",
+          "link": "https://www.npr.org/2026/12/18/nx-s1-6084845/charlie-kirk-americafest-post-trump-future",
+          "description": "An uneasy time for Turning Point USA's annual event for young conservatives, as Trump suffers setbacks in Washington."
         },
         {
-          "title": "Federal prisons are at a breaking point. The head of the system says he has a plan",
-          "link": "https://www.npr.org/2026/12/17/nx-s1-6062490/federal-prison-staff-shortage-crisis-bop-director",
-          "description": "Staff shortages at federal prisons are at what the employee union calls \"a catastrophic point.\" NPR toured a prison with the head of the Bureau of Prisons, who laid out plans for i"
+          "title": "Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing",
+          "link": "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony",
+          "description": "Congress voted to override a veto and pass a bill to compel the release of more Epstein documents. And, Luigi Mangione could face life in prison for the killing of Brian Thompson."
         }
       ]
     },
@@ -60,6 +60,11 @@
           "title": "'Very random': Trump's Truth Social venture is merging with a nuclear fusion company",
           "link": "https://www.npr.org/2026/12/15/nx-s1-6078608/truth-social-trump-media-tmtg-merger-tae-technologies-nuclear-fusion",
           "description": "Trump Media, which runs Truth Social, is merging with a nuclear fusion company called TAE Technologies. It's a deal that not many \u2013 in Wall Street or in nuclear fusion \u2013 seem to un"
+        },
+        {
+          "title": "Snails are selective with their shell adornments",
+          "link": "https://www.npr.org/2026/12/14/nx-s1-6071962/snail-are-selective-with-their-shell-adornments",
+          "description": "Certain sea snails adorn their shells with other objects, from urchin spines to bits of shell from other species \u2014 and they do so more selectively than researchers once thought."
         },
         {
           "title": "A North Carolina county uses a dog to smell for water pollution",
@@ -85,11 +90,6 @@
           "title": "Inside one company's plans to mass-produce nuclear power",
           "link": "https://www.npr.org/2026/12/08/nx-s1-5980439/small-modular-reactor-smr-nuclear-power-aalo-trump",
           "description": "Austin-based Aalo Atomics hopes to begin cranking out nuclear plants in a matter of years."
-        },
-        {
-          "title": "Scientists install sensors in Lake Superior to spot and study 'ghost particles'",
-          "link": "https://www.npr.org/2026/12/08/nx-s1-6052466/scientists-install-sensors-in-lake-superior-to-spot-and-study-ghost-particles",
-          "description": "Scientists are hunting for neutrinos deep in Lake Superior. The tiny packets of energy are sometimes called \"ghost particles\" because they're so difficult to spot and study."
         }
       ]
     },
@@ -98,7 +98,22 @@
       "name": "Health",
       "items": [
         {
-          "title": "After taking abortion pills, most who go to the doctor want to be sure it worked",
+          "title": "Measles, AI and robots, unspent HIV money: Our top global health stories of 2026",
+          "link": "https://www.npr.org/2026/12/18/g-s1-156474/global-health-ai-ebola-foreign-aid-afghanistan-2026",
+          "description": "Our readers are curious about all kinds of topics \u2014 take a look at the list of most viewed stories."
+        },
+        {
+          "title": "How to manage stress over the holidays?",
+          "link": "https://www.npr.org/2026/12/18/nx-s1-6045762/how-to-manage-stress-over-the-holidays",
+          "description": "The holiday season can bring joy, and stress. Two psychologists offer advice for how to weather this time of the year."
+        },
+        {
+          "title": "Why a military healthcare program is denying histotripsy, a new liver tumor treatment",
+          "link": "https://www.npr.org/2026/12/17/nx-s1-6078612/why-a-military-healthcare-program-is-denying-histotripsy-a-new-liver-tumor-treatment",
+          "description": "The FDA has approved a non-invasive procedure to liquify liver tumors with high-frequency sound waves, called histotripsy. One patient who wanted it was denied. Here's why, and wha"
+        },
+        {
+          "title": "After taking abortion pills, most who go to the doctor want to know the drugs worked",
           "link": "https://www.npr.org/2026/12/17/nx-s1-6070804/abortion-mifepristone-misoprostol-guttmacher",
           "description": "A new study challenges a key claim from anti-abortion rights advocates about follow-up care after telemedicine abortion access."
         },
@@ -121,21 +136,6 @@
           "title": "A new maternity billing system starts Jan. 1 and it's no bundle of joy",
           "link": "https://www.npr.org/2026/12/16/nx-s1-6072178/health-insurance-pregnancy-birth-costs-affordability",
           "description": "For patients who are expecting a baby, the scheduled Jan. 1 switch to \u00e0 la carte maternity care billing may result in more copayments and higher out-of-pocket costs."
-        },
-        {
-          "title": "How Indiana businesses got Republicans and Democrats to tackle hospital prices",
-          "link": "https://www.npr.org/2026/12/15/nx-s1-6068285/health-care-cost-control-indiana",
-          "description": "Pushed by business leaders struggling with healthcare costs, Indiana enacted a law that threatens the tax-exempt status of large hospital systems that don't meet price limits set b"
-        },
-        {
-          "title": "Cosmic ray neutron sensors sound like sci-fi. They're real and a boon to humans",
-          "link": "https://www.npr.org/2026/12/14/nx-s1-6019128/water-drought-climate-change-cosmic-ray-neutron-sensors",
-          "description": "This emerging technology can measure soil moisture \u2014 a tremendous benefit when it comes to recovery from wildfires and raising crops in a drought."
-        },
-        {
-          "title": "Meat grown from animal cells is showing up on menus. What is it?",
-          "link": "https://www.npr.org/2026/12/14/nx-s1-6071930/chicken-lab-meat-cultivated-cells",
-          "description": "Cultivated meat \u2014 which is grown in the lab with no live animals \u2014 is entering some restaurants for consumption but also being met with questions and in some cases opposition."
         }
       ]
     }
