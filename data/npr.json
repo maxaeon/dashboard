@@ -1,10 +1,35 @@
 {
-  "updated": "2026-12-18T16:13:11.020474+00:00",
+  "updated": "2026-12-19T15:27:23.815360+00:00",
   "feeds": [
     {
       "id": "1001",
       "name": "Top stories",
       "items": [
+        {
+          "title": "These widows lost nearly everything. They want to ensure that never happens to others",
+          "link": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
+          "description": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossess"
+        },
+        {
+          "title": "High fuel costs are eating into city budgets, which has a domino effect",
+          "link": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities",
+          "description": "Gas prices are down, but cities are blowing through their fuel budgets. This is hurting their ability to fund other priorities."
+        },
+        {
+          "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+          "description": "In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI's hack on Hugging Face."
+        },
+        {
+          "title": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed",
+          "link": "https://www.npr.org/2026/12/19/g-s1-160537/mlb-commissioner-rob-manfred-sends-memo-to-clubs-that-special-pride-night-uniforms-no-longer-allowed",
+          "description": "Major League Baseball will no longer allow clubs to wear special uniforms or hats for Pride Night celebrations as the Los Angeles Dodgers and San Francisco Giants had been able to "
+        },
+        {
+          "title": "House ethics panel refers Rep. Cory Mills for criminal investigation",
+          "link": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
+          "description": "The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women."
+        },
         {
           "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
           "link": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
@@ -19,31 +44,6 @@
           "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
           "link": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
           "description": "The Kentucky Republican was praised by colleagues on both sides of the aisle for his efforts to release the files in the Jeffrey Epstein case."
-        },
-        {
-          "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
-          "link": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
-          "description": "A longtime air traffic controller alleges the FAA's rushed implementation of a new AI-enhanced software system puts air travelers at risk. The whistleblower went public in a letter"
-        },
-        {
-          "title": "'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy",
-          "link": "https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt",
-          "description": "Luca Guadagnino's film shrewdly packages this AI tale as a tech-bro frat-house comedy \u2014 replete with coding, gaming, trash talk and testosterone."
-        },
-        {
-          "title": "Remembering artist, writer and filmmaker Frank Miller",
-          "link": "https://www.npr.org/2026/12/18/nx-s1-6083906/remembering-artist-writer-and-filmmaker-frank-miller",
-          "description": "Miller, who died Dec. 6, wrote influential series for both the Marvel and DC Comics franchises. His credits include Sin City, The Amazing Spider-Man and Daredevil. Originally broad"
-        },
-        {
-          "title": "The organization Charlie Kirk founded looks to a post-Trump future",
-          "link": "https://www.npr.org/2026/12/18/nx-s1-6084845/charlie-kirk-americafest-post-trump-future",
-          "description": "An uneasy time for Turning Point USA's annual event for young conservatives, as Trump suffers setbacks in Washington."
-        },
-        {
-          "title": "Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing",
-          "link": "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony",
-          "description": "Congress voted to override a veto and pass a bill to compel the release of more Epstein documents. And, Luigi Mangione could face life in prison for the killing of Brian Thompson."
         }
       ]
     },
@@ -98,6 +98,11 @@
       "name": "Health",
       "items": [
         {
+          "title": "These widows lost nearly everything. They want to ensure that never happens to others",
+          "link": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
+          "description": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossess"
+        },
+        {
           "title": "Measles, AI and robots, unspent HIV money: Our top global health stories of 2026",
           "link": "https://www.npr.org/2026/12/18/g-s1-156474/global-health-ai-ebola-foreign-aid-afghanistan-2026",
           "description": "Our readers are curious about all kinds of topics \u2014 take a look at the list of most viewed stories."
@@ -131,11 +136,6 @@
           "title": "U.S. life expectancy hits another all-time high",
           "link": "https://www.npr.org/2026/12/17/nx-s1-6078156/u-s-life-expectancy-hits-another-all-time-high",
           "description": "After falling during the COVID pandemic, life expectancy of the average American has continued to rebound and has now reached an all-time high, according to the latest federal stat"
-        },
-        {
-          "title": "A new maternity billing system starts Jan. 1 and it's no bundle of joy",
-          "link": "https://www.npr.org/2026/12/16/nx-s1-6072178/health-insurance-pregnancy-birth-costs-affordability",
-          "description": "For patients who are expecting a baby, the scheduled Jan. 1 switch to \u00e0 la carte maternity care billing may result in more copayments and higher out-of-pocket costs."
         }
       ]
     }
