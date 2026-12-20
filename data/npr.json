@@ -1,49 +1,49 @@
 {
-  "updated": "2026-12-19T15:27:23.815360+00:00",
+  "updated": "2026-12-20T15:40:36.462311+00:00",
   "feeds": [
     {
       "id": "1001",
       "name": "Top stories",
       "items": [
         {
-          "title": "These widows lost nearly everything. They want to ensure that never happens to others",
-          "link": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
-          "description": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossess"
+          "title": "Senate burns the midnight oil in last gasp of 119th Congress",
+          "link": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
+          "description": "The Senate wrapped up work for the year in the early hours of Sunday morning. They approved a federal overhaul for college sports but did not pass an annual defense bill."
         },
         {
-          "title": "High fuel costs are eating into city budgets, which has a domino effect",
-          "link": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities",
-          "description": "Gas prices are down, but cities are blowing through their fuel budgets. This is hurting their ability to fund other priorities."
+          "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+          "link": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+          "description": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week."
         },
         {
-          "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-          "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-          "description": "In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI's hack on Hugging Face."
+          "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+          "link": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+          "description": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two "
         },
         {
-          "title": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed",
-          "link": "https://www.npr.org/2026/12/19/g-s1-160537/mlb-commissioner-rob-manfred-sends-memo-to-clubs-that-special-pride-night-uniforms-no-longer-allowed",
-          "description": "Major League Baseball will no longer allow clubs to wear special uniforms or hats for Pride Night celebrations as the Los Angeles Dodgers and San Francisco Giants had been able to "
+          "title": "What to know about Trump Accounts \u2014 and its $1,000 gift",
+          "link": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
+          "description": "Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns."
         },
         {
-          "title": "House ethics panel refers Rep. Cory Mills for criminal investigation",
-          "link": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
-          "description": "The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women."
+          "title": "4 million Americans have no vote in Congress. Who represents them?",
+          "link": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
+          "description": "Residents of Guam, American Samoa, Northern Mariana Islands, U.S. Virgin Islands, Puerto Rico and Washington, D.C., contribute to the economy and serve in the military, but have no"
         },
         {
-          "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
-          "link": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
-          "description": "The legislation includes several other SNAP-related provisions, such as allowing recipients to purchase hot rotisserie chickens using their food benefits."
+          "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+          "link": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports",
+          "description": "The Senate has approved a sweeping overhaul of college sports, dramatically reshaping the playing field by establishing national rules governing athlete compensation and transfers "
         },
         {
-          "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
-          "link": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
-          "description": "The provision that makes up part of the 2026 farm bill could slightly lower gasoline costs; it's also a boost for the agricultural sector."
+          "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+          "link": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+          "description": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took offi"
         },
         {
-          "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
-          "link": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
-          "description": "The Kentucky Republican was praised by colleagues on both sides of the aisle for his efforts to release the files in the Jeffrey Epstein case."
+          "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
+          "link": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
+          "description": "Gannon Van Dyke faces up to 20 years in federal prison for a single count of wire fraud after using classified information to profit from bets on a prediction market platform."
         }
       ]
     },
@@ -98,7 +98,17 @@
       "name": "Health",
       "items": [
         {
-          "title": "These widows lost nearly everything. They want to ensure that never happens to others",
+          "title": "California bans quartz countertop fabrication",
+          "link": "https://www.npr.org/2026/12/19/nx-s1-6085467/california-bans-quartz-countertop-fabrication",
+          "description": "California regulators have approved a ban on the fabrication of quartz countertops. This comes after a recent rise in cases of silicosis, a lung disease workers get from breathing "
+        },
+        {
+          "title": "AI toys and why child development experts are concerned about them",
+          "link": "https://www.npr.org/2026/12/19/nx-s1-6079845/ai-toys-and-why-child-development-experts-are-concerned-about-them",
+          "description": "There's a slew of new AI companion toys on the market. Some experts warn parents to think twice before buying them for their kids."
+        },
+        {
+          "title": "As in-laws take their property, these widows have no time to mourn",
           "link": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
           "description": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossess"
         },
@@ -126,16 +136,6 @@
           "title": "Forget the resolutions. 5 shifts to unlock joy",
           "link": "https://www.npr.org/2026/12/17/nx-s1-5996691/2027-resolutions-happiness-mindset-robert-waldinger",
           "description": "This New Year's instead of trying to optimize your life, learn what it means to \"rest in what you already have.\" Here's advice for shifting your mindset from a psychiatrist and Zen"
-        },
-        {
-          "title": "'Walking soccer' keeps athletes on the field into old age",
-          "link": "https://www.npr.org/2026/12/17/nx-s1-6078883/walking-soccer-senior-athletes-old-age-movement-aging",
-          "description": "The sport, which has now caught on worldwide, is designed to reap all the benefits of soccer (the exercise, social connections, and fun) while minimizing the risk of injury."
-        },
-        {
-          "title": "U.S. life expectancy hits another all-time high",
-          "link": "https://www.npr.org/2026/12/17/nx-s1-6078156/u-s-life-expectancy-hits-another-all-time-high",
-          "description": "After falling during the COVID pandemic, life expectancy of the average American has continued to rebound and has now reached an all-time high, according to the latest federal stat"
         }
       ]
     }
