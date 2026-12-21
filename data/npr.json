@@ -1,49 +1,49 @@
 {
-  "updated": "2026-12-20T15:40:36.462311+00:00",
+  "updated": "2026-12-21T19:47:44.133197+00:00",
   "feeds": [
     {
       "id": "1001",
       "name": "Top stories",
       "items": [
         {
-          "title": "Senate burns the midnight oil in last gasp of 119th Congress",
-          "link": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
-          "description": "The Senate wrapped up work for the year in the early hours of Sunday morning. They approved a federal overhaul for college sports but did not pass an annual defense bill."
+          "title": "U.S. Soccer names Roberto Mart\u00ednez as head coach of the men's national team",
+          "link": "https://www.npr.org/2026/12/21/nx-s1-6087174/usmnt-coach-roberto-martinez-us-soccer",
+          "description": "U.S. Soccer has announced Roberto Mart\u00ednez as the next coach of the men's national team. He's taking over for Mauricio Pochettino, who left after the 2026 FIFA World Cup to lead Ma"
         },
         {
-          "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
-          "link": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
-          "description": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week."
+          "title": "GOP-led Congress tackles its last priorities. And, Israel's protests turn violent",
+          "link": "https://www.npr.org/2026/12/21/g-s1-160662/gop-led-congress-tackles-its-last-priorities-and-israels-protests-turn-violent",
+          "description": "Senators burned the midnight oil this weekend to finish a slate of priorities before Democrats take control of Congress. And, some protests against Israel's new government turned v"
         },
         {
-          "title": "Hezbollah supporters stream into Beirut for anti-government protest",
-          "link": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
-          "description": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two "
+          "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
+          "link": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
+          "description": "Chinese state media sees this as aligning with Beijing's view that Taiwan is part of China. Taiwan's Foreign Ministry insists \"Made in Taiwan is Made in Taiwan.\""
         },
         {
-          "title": "What to know about Trump Accounts \u2014 and its $1,000 gift",
-          "link": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
-          "description": "Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns."
+          "title": "A new generation of conservatives face an uncertain future after Trump",
+          "link": "https://www.npr.org/2026/12/21/nx-s1-6082859/a-new-generation-of-conservatives-face-an-uncertain-future-after-trump",
+          "description": "Young conservatives gathered at Turning Point's America Fest this weekend were split on who should lead the Republican party into the future."
         },
         {
-          "title": "4 million Americans have no vote in Congress. Who represents them?",
-          "link": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
-          "description": "Residents of Guam, American Samoa, Northern Mariana Islands, U.S. Virgin Islands, Puerto Rico and Washington, D.C., contribute to the economy and serve in the military, but have no"
+          "title": "Doomsday prepping is having a mainstream moment. Here's why",
+          "link": "https://www.npr.org/2026/12/21/nx-s1-6080228/prepper-kits-doomsday-prepping-ai-threats",
+          "description": "When you think of a doomsday prepper, Maggie Stack is probably not the person who comes to mind. But modern anxieties over AI and global disruption have brought new faces to the mo"
         },
         {
-          "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
-          "link": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports",
-          "description": "The Senate has approved a sweeping overhaul of college sports, dramatically reshaping the playing field by establishing national rules governing athlete compensation and transfers "
+          "title": "'Monumental' midterm leaves lessons, questions heading into presidential election",
+          "link": "https://www.npr.org/2026/12/21/nx-s1-6053024/election-results-lessons-democrats-republicans",
+          "description": "Look a little deeper at the 2026 midterm election results and there are even more lessons \u2014 and questions \u2014 for Democrats and Republicans moving into the wide open 2028 presidentia"
         },
         {
-          "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
-          "link": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
-          "description": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took offi"
+          "title": "How Trump administration visa policy has led to a new wave of family separations",
+          "link": "https://www.npr.org/2026/12/21/nx-s1-6079965/visa-pause-trump-administration-family-separations",
+          "description": "There are more than 200,000 immigrants in their home countries awaiting their visa approval, according to an estimate by the Cato Institute. Most have either a U.S. citizen spouse "
         },
         {
-          "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
-          "link": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
-          "description": "Gannon Van Dyke faces up to 20 years in federal prison for a single count of wire fraud after using classified information to profit from bets on a prediction market platform."
+          "title": "Social media loves facial estrogen cream. Dermatologists are more cautious",
+          "link": "https://www.npr.org/2026/12/21/nx-s1-6077471/estrogen-cream-aging-menopause-skin",
+          "description": "Many health and beauty influencers have been advocating the off-label use of estrogen creams meant for other parts of the body. Doctors caution that strong evidence for safety and "
         }
       ]
     },
@@ -98,6 +98,16 @@
       "name": "Health",
       "items": [
         {
+          "title": "Social media loves facial estrogen cream. Dermatologists are more cautious",
+          "link": "https://www.npr.org/2026/12/21/nx-s1-6077471/estrogen-cream-aging-menopause-skin",
+          "description": "Many health and beauty influencers have been advocating the off-label use of estrogen creams meant for other parts of the body. Doctors caution that strong evidence for safety and "
+        },
+        {
+          "title": "Struggling to restart an old habit? Sign up for Life Kit's Guide to Trying Again",
+          "link": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again",
+          "description": "Instead of picking a new resolution this new year, challenge yourself to retry a hobby you quit. Sign up for Life Kit's Guide to Trying Again for tips on how to turn your goal into"
+        },
+        {
           "title": "California bans quartz countertop fabrication",
           "link": "https://www.npr.org/2026/12/19/nx-s1-6085467/california-bans-quartz-countertop-fabrication",
           "description": "California regulators have approved a ban on the fabrication of quartz countertops. This comes after a recent rise in cases of silicosis, a lung disease workers get from breathing "
@@ -126,16 +136,6 @@
           "title": "Why a military healthcare program is denying histotripsy, a new liver tumor treatment",
           "link": "https://www.npr.org/2026/12/17/nx-s1-6078612/why-a-military-healthcare-program-is-denying-histotripsy-a-new-liver-tumor-treatment",
           "description": "The FDA has approved a non-invasive procedure to liquify liver tumors with high-frequency sound waves, called histotripsy. One patient who wanted it was denied. Here's why, and wha"
-        },
-        {
-          "title": "After taking abortion pills, most who go to the doctor want to know the drugs worked",
-          "link": "https://www.npr.org/2026/12/17/nx-s1-6070804/abortion-mifepristone-misoprostol-guttmacher",
-          "description": "A new study challenges a key claim from anti-abortion rights advocates about follow-up care after telemedicine abortion access."
-        },
-        {
-          "title": "Forget the resolutions. 5 shifts to unlock joy",
-          "link": "https://www.npr.org/2026/12/17/nx-s1-5996691/2027-resolutions-happiness-mindset-robert-waldinger",
-          "description": "This New Year's instead of trying to optimize your life, learn what it means to \"rest in what you already have.\" Here's advice for shifting your mindset from a psychiatrist and Zen"
         }
       ]
     }
