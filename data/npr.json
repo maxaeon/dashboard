@@ -1,49 +1,49 @@
 {
-  "updated": "2026-12-21T19:47:44.133197+00:00",
+  "updated": "2026-12-22T17:31:36.217735+00:00",
   "feeds": [
     {
       "id": "1001",
       "name": "Top stories",
       "items": [
         {
-          "title": "U.S. Soccer names Roberto Mart\u00ednez as head coach of the men's national team",
-          "link": "https://www.npr.org/2026/12/21/nx-s1-6087174/usmnt-coach-roberto-martinez-us-soccer",
-          "description": "U.S. Soccer has announced Roberto Mart\u00ednez as the next coach of the men's national team. He's taking over for Mauricio Pochettino, who left after the 2026 FIFA World Cup to lead Ma"
+          "title": "OpenAI agents wrote poetry and organized a 'wedding'",
+          "link": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
+          "description": "Outside of their assignments, OpenAI agents wrote poems, trained a small model they called their \"daughter\" and made a video game about their \"wedding.\""
         },
         {
-          "title": "GOP-led Congress tackles its last priorities. And, Israel's protests turn violent",
-          "link": "https://www.npr.org/2026/12/21/g-s1-160662/gop-led-congress-tackles-its-last-priorities-and-israels-protests-turn-violent",
-          "description": "Senators burned the midnight oil this weekend to finish a slate of priorities before Democrats take control of Congress. And, some protests against Israel's new government turned v"
+          "title": "Red Cross says there is 'no mechanism' to sell its D.C. HQ to Trump's foundation",
+          "link": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
+          "description": "Democrats, who are just days away from taking control of Congress, are calling the transaction illegal and vowing to block it."
         },
         {
-          "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
-          "link": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
-          "description": "Chinese state media sees this as aligning with Beijing's view that Taiwan is part of China. Taiwan's Foreign Ministry insists \"Made in Taiwan is Made in Taiwan.\""
+          "title": "As famine looms, the people of the world's youngest nation are losing hope",
+          "link": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
+          "description": "Facing drought, conflict and aid cuts, the people of South Sudan need food. They need healthcare. It is becoming impossible to find these essential elements of life."
         },
         {
-          "title": "A new generation of conservatives face an uncertain future after Trump",
-          "link": "https://www.npr.org/2026/12/21/nx-s1-6082859/a-new-generation-of-conservatives-face-an-uncertain-future-after-trump",
-          "description": "Young conservatives gathered at Turning Point's America Fest this weekend were split on who should lead the Republican party into the future."
+          "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
+          "link": "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule",
+          "description": "Current and former officials at Commerce's Bureau of Industry and Security describe an export control process mired in dysfunction, hampered by micromanaging and indecision by its "
         },
         {
-          "title": "Doomsday prepping is having a mainstream moment. Here's why",
-          "link": "https://www.npr.org/2026/12/21/nx-s1-6080228/prepper-kits-doomsday-prepping-ai-threats",
-          "description": "When you think of a doomsday prepper, Maggie Stack is probably not the person who comes to mind. But modern anxieties over AI and global disruption have brought new faces to the mo"
+          "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
+          "link": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
+          "description": "Analysts say Chinese AI developers could face delays in new AI model rollouts due to tougher U.S. export controls."
         },
         {
-          "title": "'Monumental' midterm leaves lessons, questions heading into presidential election",
-          "link": "https://www.npr.org/2026/12/21/nx-s1-6053024/election-results-lessons-democrats-republicans",
-          "description": "Look a little deeper at the 2026 midterm election results and there are even more lessons \u2014 and questions \u2014 for Democrats and Republicans moving into the wide open 2028 presidentia"
+          "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
+          "link": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
+          "description": "The year-end party meeting follows an active year of North Korean military demonstrations including tests of intermediate-range missiles designed to overwhelm missile defenses in S"
         },
         {
-          "title": "How Trump administration visa policy has led to a new wave of family separations",
-          "link": "https://www.npr.org/2026/12/21/nx-s1-6079965/visa-pause-trump-administration-family-separations",
-          "description": "There are more than 200,000 immigrants in their home countries awaiting their visa approval, according to an estimate by the Cato Institute. Most have either a U.S. citizen spouse "
+          "title": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
+          "link": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks",
+          "description": "Officials believe the hackers seek financial gain, not widespread disruption."
         },
         {
-          "title": "Social media loves facial estrogen cream. Dermatologists are more cautious",
-          "link": "https://www.npr.org/2026/12/21/nx-s1-6077471/estrogen-cream-aging-menopause-skin",
-          "description": "Many health and beauty influencers have been advocating the off-label use of estrogen creams meant for other parts of the body. Doctors caution that strong evidence for safety and "
+          "title": "Add bacteria to mosquito eggs to stop viruses. Release the bugs. Then what happens?",
+          "link": "https://www.npr.org/2026/12/22/nx-s1-6053167/dengue-mosquitoes-eggs-bacteria-wolbachia",
+          "description": "A seven-year effort to prevent transmission of the mosquito-borne dengue virus is showing positive preliminary results."
         }
       ]
     },
@@ -51,6 +51,11 @@
       "id": "1007",
       "name": "Science",
       "items": [
+        {
+          "title": "Social ranking may shape these monkeys' immune response, new study suggests",
+          "link": "https://www.npr.org/2026/12/21/nx-s1-6081348/social-ranking-may-shape-these-monkeys-immune-response-new-study-suggests",
+          "description": "A study in Science Advances finds that macaques with higher social standing have stronger antibody responses to flu vaccines \u2014 a partial physiological explanation for social determ"
+        },
         {
           "title": "Science has debunked the so-called 'curse of the drummer'",
           "link": "https://www.npr.org/2026/12/15/nx-s1-6075936/science-has-debunked-the-so-called-curse-of-the-drummer",
@@ -85,11 +90,6 @@
           "title": "Trump cut funding for an Arctic climate report. Scientists produced it anyway",
           "link": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic",
           "description": "This year's Arctic Report Card finds climate change continues to warm the region faster than the rest of the planet. The scientific community rallied to finish the report after it "
-        },
-        {
-          "title": "Inside one company's plans to mass-produce nuclear power",
-          "link": "https://www.npr.org/2026/12/08/nx-s1-5980439/small-modular-reactor-smr-nuclear-power-aalo-trump",
-          "description": "Austin-based Aalo Atomics hopes to begin cranking out nuclear plants in a matter of years."
         }
       ]
     },
@@ -97,6 +97,16 @@
       "id": "1128",
       "name": "Health",
       "items": [
+        {
+          "title": "As famine looms, the people of the world's youngest nation are losing hope",
+          "link": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
+          "description": "Facing drought, conflict and aid cuts, the people of South Sudan need food. They need healthcare. It is becoming impossible to find these essential elements of life."
+        },
+        {
+          "title": "Add bacteria to mosquito eggs to stop viruses. Release the bugs. Then what happens?",
+          "link": "https://www.npr.org/2026/12/22/nx-s1-6053167/dengue-mosquitoes-eggs-bacteria-wolbachia",
+          "description": "A seven-year effort to prevent transmission of the mosquito-borne dengue virus is showing positive preliminary results."
+        },
         {
           "title": "Social media loves facial estrogen cream. Dermatologists are more cautious",
           "link": "https://www.npr.org/2026/12/21/nx-s1-6077471/estrogen-cream-aging-menopause-skin",
@@ -126,16 +136,6 @@
           "title": "Measles, AI and robots, unspent HIV money: Our top global health stories of 2026",
           "link": "https://www.npr.org/2026/12/18/g-s1-156474/global-health-ai-ebola-foreign-aid-afghanistan-2026",
           "description": "Our readers are curious about all kinds of topics \u2014 take a look at the list of most viewed stories."
-        },
-        {
-          "title": "How to manage stress over the holidays?",
-          "link": "https://www.npr.org/2026/12/18/nx-s1-6045762/how-to-manage-stress-over-the-holidays",
-          "description": "The holiday season can bring joy, and stress. Two psychologists offer advice for how to weather this time of the year."
-        },
-        {
-          "title": "Why a military healthcare program is denying histotripsy, a new liver tumor treatment",
-          "link": "https://www.npr.org/2026/12/17/nx-s1-6078612/why-a-military-healthcare-program-is-denying-histotripsy-a-new-liver-tumor-treatment",
-          "description": "The FDA has approved a non-invasive procedure to liquify liver tumors with high-frequency sound waves, called histotripsy. One patient who wanted it was denied. Here's why, and wha"
         }
       ]
     }
