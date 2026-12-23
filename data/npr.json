@@ -1,49 +1,49 @@
 {
-  "updated": "2026-12-22T17:31:36.217735+00:00",
+  "updated": "2026-12-23T17:13:52.114107+00:00",
   "feeds": [
     {
       "id": "1001",
       "name": "Top stories",
       "items": [
         {
-          "title": "OpenAI agents wrote poetry and organized a 'wedding'",
-          "link": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
-          "description": "Outside of their assignments, OpenAI agents wrote poems, trained a small model they called their \"daughter\" and made a video game about their \"wedding.\""
+          "title": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
+          "link": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation",
+          "description": "Julie K. Brown's Miami Herald reporting led to Jeffrey Epstein's 2019 arrest for sex trafficking. She says Epstein's death in prison and new allegations against President Trump mer"
         },
         {
-          "title": "Red Cross says there is 'no mechanism' to sell its D.C. HQ to Trump's foundation",
-          "link": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
-          "description": "Democrats, who are just days away from taking control of Congress, are calling the transaction illegal and vowing to block it."
+          "title": "Novelist William Kennedy, who made Albany his muse, dies at 98",
+          "link": "https://www.npr.org/2026/12/23/511471769/william-kennedy-dead",
+          "description": "In a career that spanned seven decades, William Kennedy put his hometown of Albany, N.Y., on the literary map. The author of Legs and Ironweed said the strength of his writing was "
         },
         {
-          "title": "As famine looms, the people of the world's youngest nation are losing hope",
-          "link": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
-          "description": "Facing drought, conflict and aid cuts, the people of South Sudan need food. They need healthcare. It is becoming impossible to find these essential elements of life."
+          "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
+          "link": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
+          "description": "Trump and Eisenkot say they don't plan to strike Iran any time soon. And, a major winter storm will complicate what FAA says may be the busiest Christmas travel week in decades."
         },
         {
-          "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
-          "link": "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule",
-          "description": "Current and former officials at Commerce's Bureau of Industry and Security describe an export control process mired in dysfunction, hampered by micromanaging and indecision by its "
+          "title": "Rep. Rick Larsen on whether Democrats can stop Trump's plan to sell Red Cross HQ",
+          "link": "https://www.npr.org/2026/12/23/nx-s1-6088890/rep-rick-larsen-on-whether-democrats-can-stop-trumps-plan-to-sell-red-cross-hq",
+          "description": "Can Democrats stop the Trump administration from selling a prime piece of D.C. real estate to the president's library foundation? Leila Fadel asks Democratic Rep. Rick Larsen of Wa"
         },
         {
-          "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
-          "link": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
-          "description": "Analysts say Chinese AI developers could face delays in new AI model rollouts due to tougher U.S. export controls."
+          "title": "Why the ACA marketplace seems to have fewer sign-ups during open enrollment",
+          "link": "https://www.npr.org/2026/12/23/nx-s1-6088927/why-the-aca-marketplace-saw-fewer-sign-ups-during-open-enrollment",
+          "description": "High costs for health insurance mean fewer people are signing up on HealthCare.gov for 2027 plans. Cyberattacks and confusing new rules cause trouble, too."
         },
         {
-          "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
-          "link": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
-          "description": "The year-end party meeting follows an active year of North Korean military demonstrations including tests of intermediate-range missiles designed to overwhelm missile defenses in S"
+          "title": "AI toys this Christmas? Not so fast, Santa. Experts say they're a bad idea",
+          "link": "https://www.npr.org/2026/12/23/nx-s1-6088076/ai-toys-common-sense-media-child-development",
+          "description": "A new survey finds most parents are uncomfortable with AI toys claiming to be their child's friend and confidante. Meanwhile, New York and California have already suspended sales o"
         },
         {
-          "title": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
-          "link": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks",
-          "description": "Officials believe the hackers seek financial gain, not widespread disruption."
+          "title": "Senate Democrats ask watchdog to probe the integrity of U.S. statistics under Trump",
+          "link": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census",
+          "description": "Some Senate Democrats are asking the Government Accountability Office to review the integrity of U.S. jobs numbers, census data and other statistics after Trump officials cut staff"
         },
         {
-          "title": "Add bacteria to mosquito eggs to stop viruses. Release the bugs. Then what happens?",
-          "link": "https://www.npr.org/2026/12/22/nx-s1-6053167/dengue-mosquitoes-eggs-bacteria-wolbachia",
-          "description": "A seven-year effort to prevent transmission of the mosquito-borne dengue virus is showing positive preliminary results."
+          "title": "Trump upended education in America. What can a new Congress do about it?",
+          "link": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress",
+          "description": "Here's what has happened to federal education policy in the last two years and what a Democratic Congress can \u2014 and in some cases can't \u2014 do about it."
         }
       ]
     },
@@ -98,44 +98,44 @@
       "name": "Health",
       "items": [
         {
+          "title": "AI toys this Christmas? Not so fast, Santa. Experts say they're a bad idea",
+          "link": "https://www.npr.org/2026/12/23/nx-s1-6088076/ai-toys-common-sense-media-child-development",
+          "description": "A new survey finds most parents are uncomfortable with AI toys claiming to be their child's friend and confidante. Meanwhile, New York and California have already suspended sales o"
+        },
+        {
+          "title": "Women are becoming grandmothers later. What that means for families",
+          "link": "https://www.npr.org/2026/12/23/nx-s1-6060467/women-grandmothers-older-families-childcare",
+          "description": "New research finds older grandmotherhood can mean less time to help care for grandkids and share family history. It's happening as more families rely on grandparents to avoid expen"
+        },
+        {
+          "title": "Psychedelics are nearing FDA approval, but strict limits could remain",
+          "link": "https://www.npr.org/2026/12/23/nx-s1-6088899/psilocybin-mdma-dea-schedule",
+          "description": "Psilocybin could soon come to market as an approved medical treatment, but many restrictions on the substance could remain."
+        },
+        {
+          "title": "CDC unveils plan to regain measles eliminations status in the U.S.",
+          "link": "https://www.npr.org/2026/12/23/nx-s1-6089087/cdc-unveils-plan-to-regain-measles-eliminations-status-in-the-u-s",
+          "description": "CDC announced a plan to regain measles elimination status in the U.S. Public health experts say the plan is encouraging but comes a little late in the resurgence of the virus."
+        },
+        {
+          "title": "CDC unveils plan to regain measles elimination status amid rising cases",
+          "link": "https://www.npr.org/2026/12/22/nx-s1-6087947/cdc-unveils-plan-to-regain-measles-elimination-status-amid-rising-cases",
+          "description": "The U.S. is quickly approaching 10,000 measles cases, with at least 22 reported associated deaths. That comes weeks after the nation lost its hard-won measles elimination status."
+        },
+        {
+          "title": "DEA has to reschedule psychedelics after an FDA decision",
+          "link": "https://www.npr.org/2026/12/22/nx-s1-6079926/dea-has-to-reschedule-psychedelics-after-an-fda-decision",
+          "description": "Psilocybin could soon come to market as an approved medical treatment, but restrictions on the substance may not change as much as some in the field would like."
+        },
+        {
+          "title": "CDC releases a measles-response plan, but it's short on specifics",
+          "link": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
+          "description": "The CDC's plan focuses on preparedness, vaccination efforts, and tracking outbreaks abroad. It comes a month after the U.S. lost its status as a nation that had eliminated measles "
+        },
+        {
           "title": "As famine looms, the people of the world's youngest nation are losing hope",
           "link": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
           "description": "Facing drought, conflict and aid cuts, the people of South Sudan need food. They need healthcare. It is becoming impossible to find these essential elements of life."
-        },
-        {
-          "title": "Add bacteria to mosquito eggs to stop viruses. Release the bugs. Then what happens?",
-          "link": "https://www.npr.org/2026/12/22/nx-s1-6053167/dengue-mosquitoes-eggs-bacteria-wolbachia",
-          "description": "A seven-year effort to prevent transmission of the mosquito-borne dengue virus is showing positive preliminary results."
-        },
-        {
-          "title": "Social media loves facial estrogen cream. Dermatologists are more cautious",
-          "link": "https://www.npr.org/2026/12/21/nx-s1-6077471/estrogen-cream-aging-menopause-skin",
-          "description": "Many health and beauty influencers have been advocating the off-label use of estrogen creams meant for other parts of the body. Doctors caution that strong evidence for safety and "
-        },
-        {
-          "title": "Struggling to restart an old habit? Sign up for Life Kit's Guide to Trying Again",
-          "link": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again",
-          "description": "Instead of picking a new resolution this new year, challenge yourself to retry a hobby you quit. Sign up for Life Kit's Guide to Trying Again for tips on how to turn your goal into"
-        },
-        {
-          "title": "California bans quartz countertop fabrication",
-          "link": "https://www.npr.org/2026/12/19/nx-s1-6085467/california-bans-quartz-countertop-fabrication",
-          "description": "California regulators have approved a ban on the fabrication of quartz countertops. This comes after a recent rise in cases of silicosis, a lung disease workers get from breathing "
-        },
-        {
-          "title": "AI toys and why child development experts are concerned about them",
-          "link": "https://www.npr.org/2026/12/19/nx-s1-6079845/ai-toys-and-why-child-development-experts-are-concerned-about-them",
-          "description": "There's a slew of new AI companion toys on the market. Some experts warn parents to think twice before buying them for their kids."
-        },
-        {
-          "title": "As in-laws take their property, these widows have no time to mourn",
-          "link": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
-          "description": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossess"
-        },
-        {
-          "title": "Measles, AI and robots, unspent HIV money: Our top global health stories of 2026",
-          "link": "https://www.npr.org/2026/12/18/g-s1-156474/global-health-ai-ebola-foreign-aid-afghanistan-2026",
-          "description": "Our readers are curious about all kinds of topics \u2014 take a look at the list of most viewed stories."
         }
       ]
     }
