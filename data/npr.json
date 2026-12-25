@@ -1,49 +1,49 @@
 {
-  "updated": "2026-12-24T17:14:31.464671+00:00",
+  "updated": "2026-12-25T17:13:33.556139+00:00",
   "feeds": [
     {
       "id": "1001",
       "name": "Top stories",
       "items": [
         {
-          "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-          "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
-          "description": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and O"
+          "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+          "link": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+          "description": "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and"
         },
         {
-          "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
-          "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
-          "description": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia lau"
+          "title": "How AI companies can avoid paying their fair share",
+          "link": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
+          "description": "The AI industry is in a unique position to avoid paying their fair share in U.S. taxes. A new paper outlines nine ways companies can leverage the tax system to their advantage."
         },
         {
-          "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-          "link": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
-          "description": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent yea"
+          "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+          "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+          "description": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide "
         },
         {
-          "title": "The night sky will change dramatically if SpaceX launches 1 million AI data centers",
-          "link": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
-          "description": "With 17,000 satellites already in orbit, the streaks they leave in photographs from ground-based telescopes are already having an impact on astronomy. An exponential jump from data"
+          "title": "How 'love thy neighbor' became a political rallying cry",
+          "link": "https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry",
+          "description": "The message is known as Jesus' \"greatest commandment,\" in which he tells Christians to \"love your neighbor as yourself.\" In 2026, the idea of loving one's neighbor became intertwin"
         },
         {
-          "title": "Listen to NPR's favorite student podcasts from fourth graders",
-          "link": "https://www.npr.org/2026/12/24/nx-s1-6068633/student-podcast-challenge-fourth-grade-winners-2026",
-          "description": "For the third straight year, we invited 9- and 10-year-olds to be a part of the Student Podcast Challenge. Here are our 2026 winners and honorable mentions."
+          "title": "Morning news brief",
+          "link": "https://www.npr.org/2026/12/25/nx-s1-6081712/morning-news-brief",
+          "description": "Storms disrupt holiday travel in parts of the country, U.S. and China extend trade truce for six months, a trio of winter viruses are on the rise."
         },
         {
-          "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
-          "link": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
-          "description": "Number stations, which broadcast coded signals over short wave radio, cannot be broken, experts say."
+          "title": "Philadelphia restaurant serves up traditional Pennsylvania Dutch dishes",
+          "link": "https://www.npr.org/2026/12/25/nx-s1-6087996/philadelphia-restaurant-serves-up-traditional-pennsylvania-dutch-dishes",
+          "description": "Restaurants offering regional dining are digging into local history to serve up meals with hyper-local roots. Reporter Justin Kramon visits one of these restaurants in Philadelphia"
         },
         {
-          "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
-          "link": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
-          "description": "Women who are vaccinators are welcomed into homes when a man might not be. Now the Taliban have decreed that only men can be polio vaccinators. We interviewed one woman to hear her"
+          "title": "Woman recalls how she became an organ donor for a child",
+          "link": "https://www.npr.org/2026/12/25/nx-s1-6087766/woman-recalls-how-she-became-an-organ-donor-for-a-child",
+          "description": "This Christmas morning, a story about one woman who gave a stranger an extraordinary gift."
         },
         {
-          "title": "Remembering Frankie Valli, the falsetto-voiced frontman of The Four Seasons",
-          "link": "https://www.npr.org/2026/12/24/nx-s1-6088794/remembering-frankie-valli-the-falsetto-voiced-frontman-of-the-four-seasons",
-          "description": "Valli, who died Dec. 20, had dozens of top 40 hits in the 1960s and '70s, including \"Sherry\" and \"Big Girls Don't Cry.\" His life inspired the Broadway hit Jersey Boys. Originally b"
+          "title": "California encourages Colorado River states to follow its lead",
+          "link": "https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis",
+          "description": "California says it can cover a huge water deficit for the seven states squabbling over the Colorado River \u2013 at least for a couple of years. Can its long-term strategy work upstream"
         }
       ]
     },
@@ -51,6 +51,11 @@
       "id": "1007",
       "name": "Science",
       "items": [
+        {
+          "title": "A new dinosaur discovery adds a piece to the evolutionary puzzle",
+          "link": "https://www.npr.org/2026/12/24/nx-s1-6083885/a-new-dinosaur-discovery-adds-a-piece-to-the-evolutionary-puzzle",
+          "description": "Researchers at Johns Hopkins University have found a new dinosaur that sheds new light on the link between the prehistoric creatures and birds."
+        },
         {
           "title": "The night sky will change dramatically if SpaceX launches 1 million AI data centers",
           "link": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
@@ -85,11 +90,6 @@
           "title": "A North Carolina county uses a dog to smell for water pollution",
           "link": "https://www.npr.org/2026/12/14/nx-s1-6068176/a-dog-is-used-to-smell-for-water-pollution-by-a-north-carolina-county",
           "description": "Waste water pollution can be hard to detect. In one North Carolina county, a dog is helping out."
-        },
-        {
-          "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
-          "link": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
-          "description": "Chief Raoni Metuktire became a global symbol of the fight to protect the Amazon and Indigenous rights over decades of advocacy."
         }
       ]
     },
@@ -98,14 +98,19 @@
       "name": "Health",
       "items": [
         {
+          "title": "Cases of flu, COVID and RSV are rising. What you need to know",
+          "link": "https://www.npr.org/2026/12/25/nx-s1-6091298/cases-of-flu-covid-and-rsv-are-rising-what-you-need-to-know",
+          "description": "It's that time of year again. Flu is raging, COVID and RSV are rising, and the usual soup of misery-causing cold viruses are circulating."
+        },
+        {
           "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
           "link": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
           "description": "Women who are vaccinators are welcomed into homes when a man might not be. Now the Taliban have decreed that only men can be polio vaccinators. We interviewed one woman to hear her"
         },
         {
-          "title": "Why the ACA marketplace seems to have fewer sign-ups during open enrollment",
-          "link": "https://www.npr.org/2026/12/23/nx-s1-6088927/why-the-aca-marketplace-saw-fewer-sign-ups-during-open-enrollment",
-          "description": "High costs for health insurance mean fewer people are signing up on HealthCare.gov for 2027 plans. Cyberattacks and confusing new rules cause trouble, too."
+          "title": "As ACA enrollment winds down, a family faces $30,000 for health coverage \u2014 or more",
+          "link": "https://www.npr.org/2026/12/23/nx-s1-6088927/obamaca-aca-marketplace-2027-enrollment-healthcare-costs-uninsured",
+          "description": "Higher costs for health insurance mean fewer people are signing up on HealthCare.gov for 2027 individual plans. Cyberattacks and new eligibility rules have also complicated enrollm"
         },
         {
           "title": "Psychedelics are nearing FDA approval, but strict limits could remain",
@@ -131,11 +136,6 @@
           "title": "CDC unveils plan to regain measles elimination status amid rising cases",
           "link": "https://www.npr.org/2026/12/22/nx-s1-6087947/cdc-unveils-plan-to-regain-measles-elimination-status-amid-rising-cases",
           "description": "The U.S. is quickly approaching 10,000 measles cases, with at least 22 reported associated deaths. That comes weeks after the nation lost its hard-won measles elimination status."
-        },
-        {
-          "title": "DEA has to reschedule psychedelics after an FDA decision",
-          "link": "https://www.npr.org/2026/12/22/nx-s1-6079926/dea-has-to-reschedule-psychedelics-after-an-fda-decision",
-          "description": "Psilocybin could soon come to market as an approved medical treatment, but restrictions on the substance may not change as much as some in the field would like."
         }
       ]
     }
