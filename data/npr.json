@@ -1,49 +1,49 @@
 {
-  "updated": "2026-12-29T17:56:44.085751+00:00",
+  "updated": "2026-12-30T22:26:23.297708+00:00",
   "feeds": [
     {
       "id": "1001",
       "name": "Top stories",
       "items": [
         {
-          "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
-          "link": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
-          "description": "The selection of leaders in Tibetan Buddhism is a closely contested political issue, with China on one side and the Dalai Lama on the other."
+          "title": "California will ring in the New Year with heavy rain and snow",
+          "link": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather",
+          "description": "A massive winter storm is pounding California with high winds and powerful coastal surf. The forecast is for more to come in the days ahead."
         },
         {
-          "title": "'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race",
-          "link": "https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race",
-          "description": "Scholars and Mississippi natives Eddie Glaude Jr. and Kiese Laymon weigh in on the election of Scott Colom, the state's first Black U.S. senator in nearly 150 years. Originally bro"
+          "title": "Greetings from Iraq's central marshes, where water is returning after drought",
+          "link": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
+          "description": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer."
         },
         {
-          "title": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
-          "link": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
-          "description": "Trump defended the strikes on Cuba as Havana vowed defiance and Cuban Americans expressed mixed reactions. And, U.S. crime is down for a fourth consecutive year. Researchers examin"
+          "title": "Hacker steals Google's powerful AI code, feds search for attacker",
+          "link": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker",
+          "description": "Software that powers Gemini AI taken after Google employee credential were swiped in cyber attack"
         },
         {
-          "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
-          "link": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
-          "description": "U.S. strikes against Cuba drew widespread condemnation and the action has divided opinion on Capitol Hill."
+          "title": "27 ways to change your life in 2027",
+          "link": "https://www.npr.org/2026/12/30/nx-s1-6095450/27-ways-to-change-your-life-in-2027",
+          "description": "A roundup of ideas on how to stretch and grow this year. Maybe you want to improve your agility, be more optimistic or be a better neighbor. We've got clear and practical advice on"
         },
         {
-          "title": "Red Cross deal renews scrutiny over Trump's presidential library foundation donations",
-          "link": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny",
-          "description": "Trump's presidential library foundation took in at least $132 million last year from lobbyists, companies and Trump appointees. Watchdogs and Democrats want to know if they got any"
+          "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
+          "link": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
+          "description": "Lawmakers are questioning whether Cuba posed an imminent threat to the U.S. And, a lawsuit could block federal approval of Trump's construction projects in D.C."
         },
         {
-          "title": "In Memoriam 2026: The Musicians We Lost",
-          "link": "https://www.npr.org/2026/12/29/g-s1-158938/in-memoriam-2026-the-musicians-we-lost",
-          "description": "Music imprints on us through the people who make it, and the effect lingers after they are gone. We remember the singers, songwriters, instrumentalists and others the world of musi"
+          "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
+          "link": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
+          "description": "President Trump vowed to \"drive Communism out of our hemisphere,\" at a meeting of Latin American allies on Tuesday evening, a day after the U.S. launched strikes on Cuba."
         },
         {
-          "title": "China may prioritize relationship despite rhetoric on U.S. export-control bills",
-          "link": "https://www.npr.org/2026/12/29/nx-s1-6093912/china-us-export-control-response",
-          "description": "A long-time former Chinese envoy to the U.S. tells NPR that Beijing may push back against U.S. tech export controls, while preserving stability in relationship."
+          "title": "In 2026, filmmaking turned to the artifice of storytelling",
+          "link": "https://www.npr.org/2026/12/30/nx-s1-6095111/2026-in-review-you-can-see-everything-reality-tv-movies-digger",
+          "description": "As reality and fiction blended with the proliferation of AI, storytellers went meta: Reality TV stars broke the fourth wall. Nathan Fielder went behind the scenes. Digger tricked u"
         },
         {
-          "title": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
-          "link": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
-          "description": "New Polymarket accounts bet on U.S. attack on Cuba hours before the missiles hit, and then withdraw profits \"into the wind,\" analyst says"
+          "title": "Five moments that defined the U.S.-Cuba relationship",
+          "link": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
+          "description": "Trump's strikes in Havana takes the U.S. and Cuba relationship \"back to the early 60s\" era of military conflict, historian says"
         }
       ]
     },
@@ -51,6 +51,11 @@
       "id": "1007",
       "name": "Science",
       "items": [
+        {
+          "title": "Spacewalk to replace faulty pump on ISS successful",
+          "link": "https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful",
+          "description": "Astronauts Joshua Kutryk and Anil Menon have completed a spacewalk \u2014 their third in the last week \u2014 to repair a cooling system that failed last week on the International Space Stat"
+        },
         {
           "title": "Sound may someday be an aspect of ice skating judging",
           "link": "https://www.npr.org/2026/12/25/nx-s1-6087921/sound-may-someday-be-an-aspect-of-ice-skating-judging",
@@ -85,11 +90,6 @@
           "title": "Science has debunked the so-called 'curse of the drummer'",
           "link": "https://www.npr.org/2026/12/15/nx-s1-6075936/science-has-debunked-the-so-called-curse-of-the-drummer",
           "description": "In the 1984 movie This Is Spinal Tap, the band's drummers die mysterious, premature deaths. Scientists took a look at whether the \"curse of the drummer\" holds up in real-world meta"
-        },
-        {
-          "title": "'Very random': Trump's Truth Social venture is merging with a nuclear fusion company",
-          "link": "https://www.npr.org/2026/12/15/nx-s1-6078608/truth-social-trump-media-tmtg-merger-tae-technologies-nuclear-fusion",
-          "description": "Trump Media, which runs Truth Social, is merging with a nuclear fusion company called TAE Technologies. It's a deal that not many \u2013 in Wall Street or in nuclear fusion \u2013 seem to un"
         }
       ]
     },
@@ -97,6 +97,31 @@
       "id": "1128",
       "name": "Health",
       "items": [
+        {
+          "title": "Smoke shops seem to be popping up everywhere, as cities try to fight back",
+          "link": "https://www.npr.org/2026/12/30/nx-s1-6091343/smoke-shops-vaping-youth-smoking-nicotine-marijuana-kratom-baltimore",
+          "description": "Local officials are trying to rein in retail smoke shops in cities like Baltimore, which has about 15 per square mile. Residents say they're nuisances that promote underage smoking"
+        },
+        {
+          "title": "Fish, post offices and DIY fertilizer are part of the solution in 2026",
+          "link": "https://www.npr.org/2026/12/30/g-s1-157064/solutions-fixes-problems-fertilizer-healthcare-glasses",
+          "description": "Insightful humans are thinking hard about things that are going wrong \u2014 and trying to make them go right. The solutions involve fish, post offices and do-it-yourself fertilizer."
+        },
+        {
+          "title": "Report says New Jersey organ transplant organization's practices put patients at risk",
+          "link": "https://www.npr.org/2026/12/29/nx-s1-6095295/report-says-new-jersey-organ-transplant-organizations-practices-put-patients-at-risk",
+          "description": "According to a new congressional report, an organ procurement organization in New Jersey and a hospital in New York have engaged in unethical actions."
+        },
+        {
+          "title": "The last working day for Link, the hospital dog",
+          "link": "https://www.npr.org/2026/12/29/nx-s1-6069964/the-last-working-day-for-link-the-hospital-dog",
+          "description": "It can be difficult to leave a job, and a retirement can have a huge impact on a working environment. That was especially true for one worker at a children's hospital in Missouri"
+        },
+        {
+          "title": "Study examines the effect of ICE raids on healthcare providers",
+          "link": "https://www.npr.org/2026/12/29/nx-s1-6084166/study-examines-the-effect-of-ice-raids-on-health-care-providers",
+          "description": "ICE raids on immigrant communities have disrupted healthcare. A new study shows the secondary impact on their doctors, who feel distressed when they think they can't keep patients "
+        },
         {
           "title": "Health economist discusses the annual influx in gym memberships in the new year",
           "link": "https://www.npr.org/2026/12/29/nx-s1-6085436/health-economist-discusses-the-annual-influx-in-gym-memberships-in-the-new-year",
@@ -111,31 +136,6 @@
           "title": "Doctors describe their own distress trying to treat immigrant patients fearful of ICE",
           "link": "https://www.npr.org/2026/12/28/nx-s1-6084175/ice-immigration-raids-denver-primary-care-doctors-moral-injury",
           "description": "ICE raids on immigrant communities have disrupted healthcare. A new study shows the secondary impact on their doctors, who feel distressed when they think they can't keep patients "
-        },
-        {
-          "title": "Lost your mojo? Take inspiration from these resolute humans we profiled in 2026",
-          "link": "https://www.npr.org/2026/12/28/g-s1-156764/inspiration-profiles-global-health",
-          "description": "This year we profiled people who are helping to make the world a better place \u2014 from a teenage boy who became a menstrual educator to a health worker who lost his salary but still "
-        },
-        {
-          "title": "Could GLP-1s be a longevity drug \u2014 or is the hype ahead of the science?",
-          "link": "https://www.npr.org/2026/12/28/nx-s1-6072199/glp1-longevity-drug-aging-disease",
-          "description": "GLP-1s have been shown to combat obesity, diabetes, sleep apnea and heart disease. Some experts think they may also be the next anti-aging drug, even in people without these chroni"
-        },
-        {
-          "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
-          "link": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
-          "description": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths."
-        },
-        {
-          "title": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
-          "link": "https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana",
-          "description": "Dementia causes memory problems, but can also include psychiatric symptoms that endanger the patient or others. Healthcare systems aren't prepared to treat these complex, aging pat"
-        },
-        {
-          "title": "Get stronger in 2027. Sign up for our 5-day Guide to Building Strength",
-          "link": "https://www.npr.org/2026/12/27/g-s1-160746/get-stronger-in-2027-sign-up-for-our-5-day-guide-to-building-strength",
-          "description": "Over the course of a week, we'll send you the essentials of gaining muscle and strength, based on the latest research and interviews with some of the leading experts in the world. "
         }
       ]
     }
