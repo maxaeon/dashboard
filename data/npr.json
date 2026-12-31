@@ -1,49 +1,49 @@
 {
-  "updated": "2026-12-30T22:26:23.297708+00:00",
+  "updated": "2026-12-31T17:52:04.943723+00:00",
   "feeds": [
     {
       "id": "1001",
       "name": "Top stories",
       "items": [
         {
-          "title": "California will ring in the New Year with heavy rain and snow",
-          "link": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather",
-          "description": "A massive winter storm is pounding California with high winds and powerful coastal surf. The forecast is for more to come in the days ahead."
+          "title": "2026 was the year that AI became impossible to ignore",
+          "link": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
+          "description": "From AI agents going \"rogue\" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered concern."
         },
         {
-          "title": "Greetings from Iraq's central marshes, where water is returning after drought",
-          "link": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
-          "description": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer."
+          "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
+          "link": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
+          "description": "The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. A new generation of guardians is emerging and making an effort to"
         },
         {
-          "title": "Hacker steals Google's powerful AI code, feds search for attacker",
-          "link": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker",
-          "description": "Software that powers Gemini AI taken after Google employee credential were swiped in cyber attack"
+          "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
+          "link": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
+          "description": "A powerful storm is upending New Year's plans across California. And, a new report from New Mexico reveals how Jeffrey Epstein's abuse went unchecked for years."
         },
         {
-          "title": "27 ways to change your life in 2027",
-          "link": "https://www.npr.org/2026/12/30/nx-s1-6095450/27-ways-to-change-your-life-in-2027",
-          "description": "A roundup of ideas on how to stretch and grow this year. Maybe you want to improve your agility, be more optimistic or be a better neighbor. We've got clear and practical advice on"
+          "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+          "link": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+          "description": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday."
         },
         {
-          "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
-          "link": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
-          "description": "Lawmakers are questioning whether Cuba posed an imminent threat to the U.S. And, a lawsuit could block federal approval of Trump's construction projects in D.C."
+          "title": "4 tiny tweaks to help you get back into an old hobby",
+          "link": "https://www.npr.org/2026/12/31/nx-s1-6095447/4-tiny-tweaks-to-help-you-get-back-into-an-old-hobby",
+          "description": "Flirting with the idea of restarting an old hobby this year? Try these small-but-mighty, science-backed tips. They can help you finally hit that target you've been aiming for."
         },
         {
-          "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
-          "link": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
-          "description": "President Trump vowed to \"drive Communism out of our hemisphere,\" at a meeting of Latin American allies on Tuesday evening, a day after the U.S. launched strikes on Cuba."
+          "title": "Jazz historian Kevin Whitehead remembers a few musicians who died in 2026",
+          "link": "https://www.npr.org/2026/12/31/nx-s1-6088781/fa-kevin-whitehead-jazz-remembrance-2026",
+          "description": "We already covered the passing of Sonny Rollins, Abdullah Ibrahim and Cassandra Wilson. Now Whitehead remembers nine more, including three guitarists and the saxophone voice of The"
         },
         {
-          "title": "In 2026, filmmaking turned to the artifice of storytelling",
-          "link": "https://www.npr.org/2026/12/30/nx-s1-6095111/2026-in-review-you-can-see-everything-reality-tv-movies-digger",
-          "description": "As reality and fiction blended with the proliferation of AI, storytellers went meta: Reality TV stars broke the fourth wall. Nathan Fielder went behind the scenes. Digger tricked u"
+          "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+          "link": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+          "description": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for "
         },
         {
-          "title": "Five moments that defined the U.S.-Cuba relationship",
-          "link": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
-          "description": "Trump's strikes in Havana takes the U.S. and Cuba relationship \"back to the early 60s\" era of military conflict, historian says"
+          "title": "Morning news brief",
+          "link": "https://www.npr.org/2026/12/31/nx-s1-6090545/morning-news-brief",
+          "description": "Cuba detains several dissidents after U.S. attacks, Russia and Ukraine set to begin temporary ceasefire, California to ring in the new year with massive storm."
         }
       ]
     },
@@ -51,6 +51,11 @@
       "id": "1007",
       "name": "Science",
       "items": [
+        {
+          "title": "A tiny shrew, a spotted cat and 2026's other animal discoveries",
+          "link": "https://www.npr.org/2026/12/30/nx-s1-6081743/a-tiny-shrew-a-spotted-cat-and-2026s-other-animal-discoveries",
+          "description": "It was a big year for species discovery. Scientists identified the first new species of cat and penguin in more than a century. And many more, less charismatic, critters."
+        },
         {
           "title": "Spacewalk to replace faulty pump on ISS successful",
           "link": "https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful",
@@ -85,11 +90,6 @@
           "title": "Social ranking may shape these monkeys' immune response, new study suggests",
           "link": "https://www.npr.org/2026/12/21/nx-s1-6081348/social-ranking-may-shape-these-monkeys-immune-response-new-study-suggests",
           "description": "A study in Science Advances finds that macaques with higher social standing have stronger antibody responses to flu vaccines \u2014 a partial physiological explanation for social determ"
-        },
-        {
-          "title": "Science has debunked the so-called 'curse of the drummer'",
-          "link": "https://www.npr.org/2026/12/15/nx-s1-6075936/science-has-debunked-the-so-called-curse-of-the-drummer",
-          "description": "In the 1984 movie This Is Spinal Tap, the band's drummers die mysterious, premature deaths. Scientists took a look at whether the \"curse of the drummer\" holds up in real-world meta"
         }
       ]
     },
@@ -97,6 +97,11 @@
       "id": "1128",
       "name": "Health",
       "items": [
+        {
+          "title": "With few federal or state rules on kratom, counties make their own",
+          "link": "https://www.npr.org/2026/12/30/nx-s1-6062500/with-few-federal-or-state-rules-on-kratom-counties-make-their-own",
+          "description": "Several counties in New York have passed or are considering banning the sale of the highly addictive drug kratom. The federal government and the state both have restrictions on som"
+        },
         {
           "title": "Smoke shops seem to be popping up everywhere, as cities try to fight back",
           "link": "https://www.npr.org/2026/12/30/nx-s1-6091343/smoke-shops-vaping-youth-smoking-nicotine-marijuana-kratom-baltimore",
@@ -131,11 +136,6 @@
           "title": "New blood test can detect changes associated with Alzheimer's disease",
           "link": "https://www.npr.org/2026/12/28/nx-s1-6019546-e1/new-blood-test-can-detect-changes-associated-with-alzheimers-disease",
           "description": "Brain changes associated with Alzheimer's disease can be detected by a new type of blood test -- and a growing number of patients are asking their doctors about it."
-        },
-        {
-          "title": "Doctors describe their own distress trying to treat immigrant patients fearful of ICE",
-          "link": "https://www.npr.org/2026/12/28/nx-s1-6084175/ice-immigration-raids-denver-primary-care-doctors-moral-injury",
-          "description": "ICE raids on immigrant communities have disrupted healthcare. A new study shows the secondary impact on their doctors, who feel distressed when they think they can't keep patients "
         }
       ]
     }
