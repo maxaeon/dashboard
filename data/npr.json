@@ -1,49 +1,49 @@
 {
-  "updated": "2026-12-31T17:52:04.943723+00:00",
+  "updated": "2027-01-01T18:10:04.104744+00:00",
   "feeds": [
     {
       "id": "1001",
       "name": "Top stories",
       "items": [
         {
-          "title": "2026 was the year that AI became impossible to ignore",
-          "link": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
-          "description": "From AI agents going \"rogue\" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered concern."
+          "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
+          "link": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california",
+          "description": "Downpours flooded streets and caused mudslides across southern California. Meanwhile, so much blinding snow fell in the mountains that it was being measured by the feet rather than"
         },
         {
-          "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
-          "link": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
-          "description": "The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. A new generation of guardians is emerging and making an effort to"
+          "title": "Reporter's Notebook: Looking back at the year that upended the Kennedy Center",
+          "link": "https://www.npr.org/2027/01/01/nx-s1-6098035/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center",
+          "description": "A year ago, the Kennedy Center was still hosting some performances. As the year closes out, the main building sits dark with no renovation date on the horizon."
         },
         {
-          "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
-          "link": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
-          "description": "A powerful storm is upending New Year's plans across California. And, a new report from New Mexico reveals how Jeffrey Epstein's abuse went unchecked for years."
+          "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+          "link": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
+          "description": "There is growing uncertainty that diplomatic talks will help prevent another escalation between Iran and the U.S. And, NPR international correspondents weigh in on what to keep an "
         },
         {
-          "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
-          "link": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
-          "description": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday."
+          "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
+          "link": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
+          "description": "Pope Leo XIV opened the new year on Friday by calling for peace and salvation for a world dominated by the \"worship of power\" and thirst for technological progress."
         },
         {
-          "title": "4 tiny tweaks to help you get back into an old hobby",
-          "link": "https://www.npr.org/2026/12/31/nx-s1-6095447/4-tiny-tweaks-to-help-you-get-back-into-an-old-hobby",
-          "description": "Flirting with the idea of restarting an old hobby this year? Try these small-but-mighty, science-backed tips. They can help you finally hit that target you've been aiming for."
+          "title": "Planning commission advances Trump projects in a marathon New Year's Eve meeting",
+          "link": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans",
+          "description": "The National Capital Planning Commission advanced Trump's construction agenda, despite hours of public pushback, just days before Democrats gain seats on the panel and a majority i"
         },
         {
-          "title": "Jazz historian Kevin Whitehead remembers a few musicians who died in 2026",
-          "link": "https://www.npr.org/2026/12/31/nx-s1-6088781/fa-kevin-whitehead-jazz-remembrance-2026",
-          "description": "We already covered the passing of Sonny Rollins, Abdullah Ibrahim and Cassandra Wilson. Now Whitehead remembers nine more, including three guitarists and the saxophone voice of The"
-        },
-        {
-          "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-          "link": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
-          "description": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for "
+          "title": "New year, new chapter",
+          "link": "https://www.npr.org/2027/01/01/nx-s1-6087782/new-year-new-chapter",
+          "description": "On this New Year's Day, StoryCorps presents two stories about beginnings."
         },
         {
           "title": "Morning news brief",
-          "link": "https://www.npr.org/2026/12/31/nx-s1-6090545/morning-news-brief",
-          "description": "Cuba detains several dissidents after U.S. attacks, Russia and Ukraine set to begin temporary ceasefire, California to ring in the new year with massive storm."
+          "link": "https://www.npr.org/2027/01/01/nx-s1-6090557/morning-news-brief",
+          "description": "Trump is weighing new attacks on Iran, Taiwan pushes back against Trump's remarks suggesting the island as a part of China, Federal planning commission votes to approve several of "
+        },
+        {
+          "title": "California high court rejects governor's request to commute hundreds of death row sentences",
+          "link": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences",
+          "description": "The decision deals a blow to Newsom, a Democrat, who wants to grant clemency to all 548 people on California's death row before he leaves office in January after eight years and as"
         }
       ]
     },
